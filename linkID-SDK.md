@@ -1,8 +1,3 @@
-linkID SDK
-==========
-
-This project contains the SDK artifacts for integrating linkID in your webapp.
-
 If you have absolutely no idea what linkID is, please visit [www.linkid.be](http://www.linkid.be) first.
 
 How does it work?
