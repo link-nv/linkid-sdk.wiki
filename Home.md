@@ -83,9 +83,9 @@ The web service client is off course included in the SDK's, next to an example p
 Java
 ====
 
-We provide a very [basic web application](https://github.com/link-nv/linkid-sdk/tree/master/safe-online-sdk-example-mobile) to illustrate how to integrate linkID using our Java SDK. You can find this webapp here.
+We provide a very [basic web application](https://github.com/link-nv/linkid-sdk/tree/master/linkid-sdk-example-mobile) to illustrate how to integrate linkID using our Java SDK. You can find this webapp here.
 
-If you really can't wait to get this example working, the only thing you need to change is a file called [linkID.xml](https://github.com/link-nv/linkid-sdk/blob/master/safe-online-sdk-example-mobile/src/main/resources/linkID.xml). This contains properties telling our SDK to which linkID we will talk, and the location of the example webapp itself. Mofify the web.appBase and web.appConfidentialBase properties, build the war file, deploy it in tomcat and it should be working with our demo linkID server.
+If you really can't wait to get this example working, the only thing you need to change is a file called [linkID.xml](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk-example-mobile/src/main/resources/linkID.xml). This contains properties telling our SDK to which linkID we will talk, and the location of the example webapp itself. Mofify the web.appBase and web.appConfidentialBase properties, build the war file, deploy it in tomcat and it should be working with our demo linkID server.
 
 If you go to production and want to use the linkID production service ( service.linkid.be ), don't forget to change the properties in this file.
 
@@ -96,23 +96,23 @@ First, you will need to add following maven dependencies available from our [mav
 
  ```xml
 <dependency>
-    <groupId>net.lin-k.safe-online.client.sdk</groupId>
-	<artifactId>safe-online-sdk</artifactId>
+    <groupId>net.lin-k.linkid.client.sdk</groupId>
+	<artifactId>linkid-sdk</artifactId>
     <version>2.1</version>
 </dependency>
 <dependency>
-    <groupId>net.lin-k.safe-online.client.sdk</groupId>
-	<artifactId>safe-online-sdk-saml2</artifactId>
+    <groupId>net.lin-k.linkid.client.sdk</groupId>
+	<artifactId>linkid-sdk-saml2</artifactId>
     <version>2.1</version>
 </dependency>
 <dependency>
-   	<groupId>net.lin-k.safe-online.client.sdk</groupId>
-	<artifactId>safe-online-sdk-ws</artifactId>
+   	<groupId>net.lin-k.linkid.client.sdk</groupId>
+	<artifactId>linkid-sdk-ws</artifactId>
     <version>2.1</version>
 </dependency>
  ```
 
-If you are not a big fan of maven and use ant or your own fancy build tool, you can find those jar files directly [here](http://repo.linkid.be/releases/net/lin-k/safe-online/client/sdk/).
+If you are not a big fan of maven and use ant or your own fancy build tool, you can find those jar files directly [here](http://repo.linkid.be/releases/net/lin-k/linkid/client/sdk/).
 
 Configuration
 -------------
@@ -185,4 +185,4 @@ When you'll receive such an update, you'll then have to fetch the complete statu
 
 WIP
 
-We provide a very basic web application to illustrate how to integrate linkID using our .NET SDK. You can find this webapp @ [linkID .NET SDK](http://repo.linkid.be/releases/net/lin-k/safe-online/client/sdk/safe-online-sdk-dotnet).
+We provide a very basic web application to illustrate how to integrate linkID using our .NET SDK. You can find this webapp @ [linkID .NET SDK](http://repo.linkid.be/releases/net/lin-k/linkid/client/sdk/linkid-sdk-dotnet).
