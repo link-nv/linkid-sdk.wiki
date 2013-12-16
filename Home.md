@@ -183,6 +183,4 @@ When you'll receive such an update, you'll then have to fetch the complete statu
 .NET
 ====
 
-WIP
-
-We provide a very basic web application to illustrate how to integrate linkID using our .NET SDK. You can find this webapp @ [linkID .NET SDK](http://repo.linkid.be/releases/net/lin-k/linkid/client/sdk/linkid-sdk-dotnet).
+The .NET documentation at this point is very parse and a WIP yet for now hopefully by going through the very basic [example project](https://github.com/link-nv/linkid-sdk-dotnet/tree/master/linkid-sdk-dotnet/src/main/linkid-sdk-dotnet) should help you to get started.
