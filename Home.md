@@ -53,6 +53,12 @@ The **data-login-href** points to the location that will send the authentication
 
 The **data-completion-href** points to the location the web application should redirect to when the user has successfully logged in with linkID.
 
+**Further customization** 
+
+If you want to automatically start the login when your page loads, you can simply add the **data-start-on-load** data attribute to your linkID login link. 
+
+If the linkID javascript has successfully initialized your linkID login link, the attribute **data-linkid-initialized** will be added to your login link.
+
 Payments
 --------
 
