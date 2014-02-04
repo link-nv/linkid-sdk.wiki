@@ -189,4 +189,4 @@ When you'll receive such an update, you'll then have to fetch the complete statu
 .NET
 ====
 
-The .NET documentation at this point is very parse and a WIP yet for now hopefully by going through the very basic [example project](https://github.com/link-nv/linkid-sdk-dotnet/tree/master/linkid-sdk-dotnet/src/main/linkid-sdk-dotnet) should help you to get started.
+The .NET documentation at this point is very parse and a WIP yet for now hopefully by going through the very basic [example project](https://github.com/link-nv/linkid-sdk-dotnet/tree/master/linkid-sdk-dotnet/) should help you to get started.
