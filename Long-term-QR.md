@@ -59,6 +59,15 @@ The source code of the web service client can be found [here](https://github.com
 
 You notice 2 constructors, one for the username token, one for the x509 token. The rest should be self explanatory.
 
+You can create a long term session for 20EUR in linkID as follows
+```java
+LTQRClient client = new LTQRClientImpl(wsLocation, wsUsername, wsPassword);
+
+PaymentContext paymentContext = new PaymentContext(20000, Currency.EUR, "Custom payment context", orderReference, null, 10, false, true);
+DateTime expiryDate = DateTime.Now.AddMonths(3);
+
+LTQRSession session = client.push(paymentContext, false, expiryDate, null);
+```
 You can find an example on its usage [in a simple unit test](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet-test/src/test/cs/TestLTQRClient.cs)
 
 An example on how to deal with notifications from linkID can be found [here](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/LTQRNotification.aspx.cs)
