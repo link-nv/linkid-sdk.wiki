@@ -25,4 +25,7 @@ https://your.host.com/site/paymentUpdate?orderRef=132456-78996-4563-45636
 ```
 You then need to request detailed payment information for that transaction using the linkID payment web service.
 
-See this [Java example](https://github.com/link-nv/linkid-sdk/blob/master/examples/example-mobile/src/main/java/net/link/safeonline/sdk/example/mobile/PaymentStateChangedServlet.java) or this [.NET example](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/PaymentStateChanged.aspx.cs) that shows how.
+Check out following examples for more detail:
+* [Java example](https://github.com/link-nv/linkid-sdk/blob/master/examples/example-mobile/src/main/java/net/link/safeonline/sdk/example/mobile/PaymentStateChangedServlet.java)
+* [.NET example](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/PaymentStateChanged.aspx.cs)
+* [PHP example](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/PaymentStateChanged.php)
