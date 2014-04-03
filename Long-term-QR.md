@@ -71,3 +71,10 @@ LTQRSession session = client.push(paymentContext, false, expiryDate, null);
 You can find an example on its usage [in a simple unit test](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet-test/src/test/cs/TestLTQRClient.cs)
 
 An example on how to deal with notifications from linkID can be found [here](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/LTQRNotification.aspx.cs)
+
+## PHP SDK
+
+The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/LinkIDLTQRClient.php)
+
+Check out [this example](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/ws/LTQRWSExample.php) on how to use it.
+
