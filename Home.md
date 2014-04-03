@@ -7,6 +7,7 @@ Contact the linkID team @ help@linkid.be if you wish to setup your app in the li
 ### Getting started
 * [Getting started - Java](https://github.com/link-nv/linkid-sdk/wiki/Getting-Started-with--Java)
 * [Getting started - .NET](https://github.com/link-nv/linkid-sdk/wiki/Getting-Started-with-.NET)
+* [Getting started - PHP](https://github.com/link-nv/linkid-sdk/wiki/Getting-Started-with-PHP)
 
 ### Some background
 * [How does it all work](https://github.com/link-nv/linkid-sdk/wiki/How-does-it-all-work)
@@ -17,6 +18,7 @@ Contact the linkID team @ help@linkid.be if you wish to setup your app in the li
 ### The server side
 * [Server side - Java](https://github.com/link-nv/linkid-sdk/wiki/Server-side-Java)
 * [Server side - .NET](https://github.com/link-nv/linkid-sdk/wiki/Server-side-.NET)
+* [Server side - PHP](https://github.com/link-nv/linkid-sdk/wiki/Server-side-PHP)
 
 ### Payments
 * [linkID payments](https://github.com/link-nv/linkid-sdk/wiki/Payments)
