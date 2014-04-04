@@ -78,3 +78,4 @@ The source code of the web service client can be found [here](https://github.com
 
 Check out [this example](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/ws/LTQRWSExample.php) on how to use it.
 
+An example on how to deal with notifications from linkID can be found [here](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/LTQRNotification.php)
