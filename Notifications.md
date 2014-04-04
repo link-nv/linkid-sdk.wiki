@@ -9,13 +9,13 @@ Note that off course you cannot receive notifications for other applications as 
 
 The notification will be a simple HTTP GET to a location you agree on with a linkID administrator and will look like this:
 
-> https://{your-notification-location}?topic=urn%3Anet%3Alin-k%3Asafe-online%3Atopic%3Auser%3Aattribute%3Aupdate&userId=9fbb928d-e030-4eaf-b995-edd32f8315aa&filter=profile.familyName&info=2362a0d5-49a3-42da-bd88-1eddf9bb8704
+> https://{your-notification-location}?topic=urn%3Anet%3Alin-k%3Alinkid%3Atopic%3Auser%3Aattribute%3Aupdate&userId=9fbb928d-e030-4eaf-b995-edd32f8315aa&filter=profile.familyName&info=2362a0d5-49a3-42da-bd88-1eddf9bb8704
 
 The **topic** field will contain an URI with one of following values:
-* urn:net:lin-k:safe-online:topic:user:remove
-* urn:net:lin-k:safe-online:topic:user:unsubscribe
-* urn:net:lin-k:safe-online:topic:user:attribute:update
-* urn:net:lin-k:safe-online:topic:user:attribute:remove
+* urn:net:lin-k:linkid:topic:user:remove
+* urn:net:lin-k:linkid:topic:user:unsubscribe
+* urn:net:lin-k:linkid:topic:user:attribute:update
+* urn:net:lin-k:linkid:topic:user:attribute:remove
 
 The **userId** field is the linkID user ID.
 
