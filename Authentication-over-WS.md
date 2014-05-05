@@ -41,8 +41,9 @@ Have a look at [ExampleWSServlet](https://github.com/link-nv/linkid-sdk/blob/mas
 
 Start the linkID authentication with:
 ```java
-AuthnSession authnSession = AuthWSUtils.startAuthentication( config().linkID().app().name(), 
-                                                             null, null, null, Locale.ENGLISH, null, false );
+AuthnSession authnSession = AuthWSUtils.startAuthentication( 
+              config().linkID().app().name(), 
+              null, null, null, Locale.ENGLISH, null, false );
 ``` 
 
 Poll the linkID authentication with:
