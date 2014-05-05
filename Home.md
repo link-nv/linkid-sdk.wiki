@@ -1,6 +1,6 @@
 If you have absolutely no idea what linkID is, please visit [www.linkid.be](http://www.linkid.be) first.
 
-The examples below have been configured to work out of the box against a demo linkID application **demo-test**
+The examples below have been configured to work out of the box against a demo linkID application **example-mobile**
 
 Contact the linkID team @ help@linkid.be if you wish to setup your app in the linkID service
 
