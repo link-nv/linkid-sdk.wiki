@@ -54,6 +54,5 @@ PollResponse<Response> pollResponse = AuthWSUtils.pollAuthentication(
 
 You can parse the SAML v2.0 authentication response with:
 ```java
-AuthnResponseDO authnResponse = AuthWSUtils.parse( 
-              pollResponse.getResponse() );
+AuthnResponseDO authnResponse = AuthWSUtils.parse(pollResponse.getResponse() );
 ``` 
