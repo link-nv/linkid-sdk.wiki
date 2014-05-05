@@ -83,7 +83,6 @@ The name of your web application as configured in linkID, the linkID base path, 
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
 
 <properties>
-
     <entry key="linkID.app.name">example-mobile</entry>
     <entry key="linkID.app.keyProvider">class://example-mobile:secret:secret@net.link.safeonline.sdk.example.mobile.ExampleMobileKeyProviderService</entry>
     <entry key="web.landingPath">/login</entry>
