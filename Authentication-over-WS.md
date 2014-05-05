@@ -48,11 +48,12 @@ AuthnSession authnSession = AuthWSUtils.startAuthentication(
 
 Poll the linkID authentication with:
 ```java
-PollResponse<Response> pollResponse = AuthWSUtils.pollAuthentication( authnSession.getSessionId(), 
-                                                                      Locale.ENGLISH );
+PollResponse<Response> pollResponse = AuthWSUtils.pollAuthentication( 
+              authnSession.getSessionId(), Locale.ENGLISH );
 ``` 
 
 You can parse the SAML v2.0 authentication response with:
 ```java
-AuthnResponseDO authnResponse = AuthWSUtils.parse( pollResponse.getResponse() );
+AuthnResponseDO authnResponse = AuthWSUtils.parse( 
+              pollResponse.getResponse() );
 ``` 
