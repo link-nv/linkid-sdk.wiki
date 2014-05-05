@@ -27,7 +27,7 @@ Contact the linkID team @ help@linkid.be if you wish to setup your app in the li
 * [linkID long term QR](https://github.com/link-nv/linkid-sdk/wiki/Long-term-QR)
 
 ### Authentication over Web Services
-* [linkID authentication over WS](https://github.com/link-nv/linkid-sdk/wiki/ws)
+* [linkID authentication over WS](https://github.com/link-nv/linkid-sdk/wiki/Authentication-over-WS)
 
 ### Notifications
 * [linkID notifications](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
