@@ -56,3 +56,32 @@ You can parse the SAML v2.0 authentication response with:
 ```java
 AuthnResponseDO response = AuthWSUtils.parse(pollResponse.getResponse());
 ``` 
+
+# PHP SDK
+
+A very basic proof of concept example can be found [here](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/WSAuthnExample.php)
+
+On first load of this page, it will start a linkID authentication session and display the QR code.
+If you manually refresh the page after that, it will poll the linkID authentication session.
+
+Start the linkID authentication session with
+```php
+    $saml2Util = new LinkIDSaml2();
+    $loginConfig = new LinkIDLoginConfig($linkIDHost);
+    $deviceContext = "PHP WS Example context";
+    $attributeSuggestions = array("profile.familyName" => "Test", 
+                                  "profile.givenName" => "Mister", 
+                                  "profile.dob" => new DateTime());
+    $paymentContext = new LinkIDPaymentContext(500, "PHP Payment description");
+    $authnRequest = $saml2Util->generateAuthnRequest($linkIDAppName, $loginConfig, 
+                null, $deviceContext, $attributeSuggestions, $paymentContext);
+
+    $linkIDAuthnSession = $client->start($authnRequest, "en");
+```
+
+Poll the linkID authentication session with
+```php
+$linkIDPollResponse = $client->poll($saml2Util, $linkIDAuthnSession->sessionId);
+```
+
+When successful, the **$linkIDPollResponse** will contain the [user's linkID authentication context](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/LinkIDAuthnContext.php) which contains the userId, his attributes and an optional payment response.
