@@ -77,7 +77,7 @@ Start the linkID authentication session with
 
 Poll the linkID authentication session with
 ```php
-$linkIDPollResponse = $client->poll($saml2Util, $linkIDAuthnSession->sessionId);
+$pollResponse = $client->poll($saml2Util, $linkIDAuthnSession->sessionId);
 ```
 
 When successful, the **$linkIDPollResponse** will contain the [user's linkID authentication context](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/LinkIDAuthnContext.php) which contains the userId, his attributes and an optional payment response.
