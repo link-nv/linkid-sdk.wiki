@@ -35,7 +35,7 @@ The response will contain:
 
 # Java SDK
 
-To start, have a look at the [Web service example](https://github.com/link-nv/linkid-sdk/tree/master/examples/example-ws)
+To start, have a look at the [Web service example](https://github.com/link-nv/linkid-sdk/tree/master/examples/example-ws-username)
 This is a very basic proof of concept that basically has 1 servlet which on first load will start a linkID authentication and display the QR code image and subsequent loads will poll the authentication.
 Have a look at [ExampleWSServlet](https://github.com/link-nv/linkid-sdk/blob/master/examples/example-ws/src/main/java/net/link/safeonline/sdk/example/ws/ExampleWSServlet.java)
 
