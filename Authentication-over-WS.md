@@ -69,14 +69,10 @@ Start the linkID authentication session with
     $saml2Util = new LinkIDSaml2();
     $loginConfig = new LinkIDLoginConfig($linkIDHost);
     $deviceContext = "PHP WS Example context";
-    $attributeSuggestions = array("profile.familyName" => "Test", 
-                                  "profile.givenName" => "Mister", 
-                                  "profile.dob" => new DateTime());
-    $paymentContext = new LinkIDPaymentContext(500, "PHP Payment description");
-    $authnRequest = $saml2Util->generateAuthnRequest($linkIDAppName, $loginConfig, 
-                null, $deviceContext, $attributeSuggestions, $paymentContext);
+    $authnRequest = $saml2Util->generateAuthnRequest($linkIDAppName, 
+          $loginConfig, null, $deviceContext, null, null);
 
-    $linkIDAuthnSession = $client->start($authnRequest, "en");
+    $linkIDAuthnSession = $client->start($authnRequest);
 ```
 
 Poll the linkID authentication session with
