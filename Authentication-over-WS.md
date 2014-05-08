@@ -81,3 +81,26 @@ $pollResponse = $client->poll($saml2Util, $linkIDAuthnSession->sessionId);
 ```
 
 When successful, the **$linkIDPollResponse** will contain the [user's linkID authentication context](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/LinkIDAuthnContext.php) which contains the userId, his attributes and an optional payment response.
+
+# .NET SDK
+
+A very basic proof of concept example can be found [here](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/LoginWS.aspx.cs)
+
+On first load of this page, it will start a linkID authentication session and display the QR code.
+If you manually refresh the page after that, it will poll the linkID authentication session.
+
+Start the linkID authentication session with
+```java
+AuthnSession authnSession = WSLoginUtil.startLinkIDAuthentication(TestUtil.LINKID_HOST,
+                    TestUtil.wsUsername, TestUtil.wsPassword, TestUtil.APP_NAME,
+                    "WS Device context", null, null, TestUtil.language, null, false);  
+```
+
+Poll the linkID authentication session with
+```php
+PollResponse pollResponse =  WSLoginUtil.pollLinkIDAuthentication(TestUtil.LINKID_HOST,
+                    TestUtil.wsUsername, TestUtil.wsPassword,
+                    authnSession.saml2AuthUtil, authnSession.sessionId, TestUtil.language);
+```
+
+When successful, the **pollResponse** will contain the [user's linkID authentication context](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet/src/main/cs/auth/AuthenticationProtocolContext.cs) which contains the userId, his attributes and an optional payment response.
