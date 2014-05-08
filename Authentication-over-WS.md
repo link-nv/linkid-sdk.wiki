@@ -101,7 +101,8 @@ Poll the linkID authentication session with
 ```php
 PollResponse pollResponse =  WSLoginUtil.pollLinkIDAuthentication(
           TestUtil.LINKID_HOST,TestUtil.wsUsername, TestUtil.wsPassword,
-          authnSession.saml2AuthUtil, authnSession.sessionId, TestUtil.language);
+          authnSession.saml2AuthUtil, authnSession.sessionId, 
+          TestUtil.language);
 ```
 
 When successful, the **pollResponse** will contain the [user's linkID authentication context](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet/src/main/cs/auth/AuthenticationProtocolContext.cs) which contains the userId, his attributes and an optional payment response.
