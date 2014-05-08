@@ -91,9 +91,10 @@ If you manually refresh the page after that, it will poll the linkID authenticat
 
 Start the linkID authentication session with
 ```java
-AuthnSession authnSession = WSLoginUtil.startLinkIDAuthentication(TestUtil.LINKID_HOST,
-                    TestUtil.wsUsername, TestUtil.wsPassword, TestUtil.APP_NAME,
-                    "WS Device context", null, null, TestUtil.language, null, false);  
+AuthnSession authnSession = WSLoginUtil.startLinkIDAuthentication(
+          TestUtil.LINKID_HOST, TestUtil.wsUsername, TestUtil.wsPassword, 
+          TestUtil.APP_NAME, "WS Device context", null, null, 
+          TestUtil.language, null, false);  
 ```
 
 Poll the linkID authentication session with
