@@ -3,6 +3,7 @@ Applications integrated with linkID can subscribe to certain linkID events such 
 * linkID user removed his/her account
 * linkID user updated a linkID attribute
 * linkID user removed a linkID attribute
+* linkID user removed/update a linkID attribute for an attribute in your app's identity
 
 If you wish to receive notifications for one of those events, contact a linkID administrator to enable this.
 Note that off course you cannot receive notifications for other applications as the one you own or for attributes that are not enabled for your application
@@ -16,6 +17,7 @@ The **topic** field will contain an URI with one of following values:
 * urn:net:lin-k:linkid:topic:user:unsubscribe
 * urn:net:lin-k:linkid:topic:user:attribute:update
 * urn:net:lin-k:linkid:topic:user:attribute:remove
+* urn:net:lin-k:linkid:topic:user:identity:update
 
 The **userId** field is the linkID user ID.
 
