@@ -9,17 +9,12 @@ Add following dependencies to your project:
 <dependency>
     <groupId>net.lin-k.linkid.client.sdk</groupId>
 	<artifactId>linkid-sdk</artifactId>
-    <version>2.30</version>
+    <version>2.37</version>
 </dependency>
 <dependency>
     <groupId>net.lin-k.linkid.client.sdk</groupId>
 	<artifactId>linkid-sdk-saml2</artifactId>
-    <version>2.30</version>
-</dependency>
-<dependency>
-   	<groupId>net.lin-k.linkid.client.sdk</groupId>
-	<artifactId>linkid-sdk-ws</artifactId>
-    <version>2.30</version>
+    <version>2.37</version>
 </dependency>
  ```
 
