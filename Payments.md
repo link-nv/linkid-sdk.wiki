@@ -8,10 +8,26 @@ In the payment context, you can specify the following:
 * **Currency** currency to pay in, only EUR is supported for now
 * **Payment description**  linkID will allways first show a default, non modifiable payment description in the mobile app. This to ensure that the web application cannot by accident show a wrong payment amount to the user. The optional payment description can be used to add some extra meaningful context to the payment transaction. This is optional.
 * **Order reference** An order reference which will be used in payment status updates sent from linkID to your webapp. This is optional, if not specified linkID will generate a UUID one for you. The order reference is returned in the PaymentResponse piggybacked on the returned SAML v2.0 authentication response
-* **Payment profile** within the payment configuration in linkID and DocData for your application, you can define multiple payment profiles. These allows for specifying that for example for a certain transaction only credit cards are allowed to be used. This is optional.
+* **Payment profile** within the payment configuration in linkID and DocData for your application, you can define multiple payment profiles. These allow for specifying that for example for a certain transaction only credit cards are allowed to be used. This is optional, a default will be configured when setting up your app within the linkID backend.
 * **Payment validation time** payment validation time is the time linkID will wait for validation of the payment transaction.
-* **Show add payment link** If the user does not have a payment card linked to his linkID account, you can allow linkID to show an add payment method option in the linkID mobile client. If the user selects this, a linkID that will open a popup window will be shown in the iframe of the linkID QR code. You can disable this behaviour with the show add payment link flag. Default is true
-* **Allow deferred pay** An alternative to the situation where a linkID user does not yet have a payment card linked to his linkID account is allowing the user to pay for it later. He will be sent an e-mail where he can then complete the payment transaction. The payment response returned to your webapp will then have the status DEFERRED. Default is false
+
+### Payments for users with no payment method linked
+
+If a linkID user wants to make a linkID payment, but has not yet linked a payment method to his linkID account, you have 3 options on handling this. In all 3 cases the client side behaviour will be that an "Add new payment method" button will be an extra option in the payment view. Which option you wish to choose ( or neither of the 3 options ) can be specified in the payment context.
+
+1. **Deferred payments** 
+
+Here the linkID user will be sent an e-mail with a link where he can complete the payment at a later time. This way the user can make the payment and simultaneously add a payment method to his linkID account at later time. The linkID payment will finish and the payment response embedded in the SAML v2.0 authentication response will have a payment state DEFERRED.
+
+2. **Show add payment method link**
+
+In this situation at the end of the mobile client's steps the user will be presented an "Add new payment method" link in the linkID iframe. When selected, a popup will appear and the user will be redirected to the Docdata payment menu where he can complete the payment and simultaneously add a new payment method to his linkID account. The downside of this option is that more and more users will have a popup blocker installed in their browser which makes this flow a little harder.
+
+3. **Return payment menu URL**
+
+This option is similar to the "show add payment method link" option with the difference that linkID will return you the Docdata payment menu URL in the payment response embedded in the SAML v2.0 authentication response. You will then have to redirect the user to that URL. From the Docdata payment menu, the user can be redirect to several URLs depending on the success of the payment ( success, cancelled, error, pending ).
+These return URLs can be configured within the linkID backend with your application configuration.
+You can also choose to override these for each payment individually in the payment context you pass along when starting the payment.
 
 ### Payment validation time
 
