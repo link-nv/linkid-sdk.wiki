@@ -28,9 +28,10 @@ When you receive this update, you can pull the payment details using the long te
 
 ## Web service
 
-The long term QR web service has 3 operations
+The long term QR web service has 4 operations
 
 1. **push** i.e. create a long term QR code
+1. **change** i.e. change an existing long term QR code
 1. **pull** i.e. fetch payment details for a specified long term QR code. You can fetch a specific client sessionId, multiple client sessionIds, all client sessionIds for a specific order reference, or just all client sessionIds for all order references.
 1. **remove** i.e. remove a long term QR code and all possible made client sessions attached to it
 
