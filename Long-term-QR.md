@@ -6,6 +6,9 @@ Every time somebody then makes a payment via linkID with this QR code, linkID ca
 This payment context is optional so you could also use the long term QR codes for cases like printing out a static code to have users sign up to e.g. a newsletter, ...
 
 ## Configuration
+You can customize the authentication and finished message that will be displayed in the mobile app.
+If the LTQR is a payment, the authentication message will not be used as linkID does not allow overriding the main message in the pin view. This is to prevent accidental wrong display of the amount to pay. The message below that payment message can be configured in the PaymentContext.description field.
+
 The payment context you push to linkID has the same options as mentioned in the [Payments](https://github.com/link-nv/linkid-sdk/wiki/Payments) section. Off course do not all options apply here such as the show add payment method link, validation time.
 
 Besides that you have the option to specify of the long term QR is **one time use** only or not.
