@@ -24,3 +24,8 @@ The **userId** field is the linkID user ID.
 The **filter** field is an optional field depending on the event and will contain for example the attribute name
 
 The **info** field is an optional field depending on the event and will contain for example the attribute id
+
+If you receive a notification concerning an attribute of a user, you can fetch the updated attribute value using the linkID attribute web service. The clients for this web service can be found below:
+* [Java WS Client](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk-saml2/src/main/java/net/link/safeonline/sdk/ws/attrib/AttributeClientImpl.java)
+* [.NET WS Client](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet/src/main/cs/ws/attrib/AttributeClientImpl.cs)
+* [PHP WS Client](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/LinkIDAttributeClient.php)
