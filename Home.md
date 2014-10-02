@@ -31,3 +31,6 @@ Contact the linkID team @ help@linkid.be if you wish to setup your app in the li
 
 ### Notifications
 * [linkID notifications](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
+
+### Reporting
+* [linkID Reporting](https://github.com/link-nv/linkid-sdk/wiki/Reporting)
