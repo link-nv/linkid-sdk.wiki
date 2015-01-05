@@ -13,21 +13,19 @@ In the payment context, you can specify the following:
 
 ### Payments for users with no payment method linked
 
-If a linkID user wants to make a linkID payment, but has not yet linked a payment method to his linkID account, you have 3 options on handling this. In all 3 cases the client side behaviour will be that an "Add new payment method" button will be an extra option in the payment view. Which option you wish to choose ( or neither of the 3 options ) can be specified in the payment context.
+If a linkID user wants to make a linkID payment, but has not yet linked a payment method to his linkID account, you have the following options:
 
-1. **Deferred payments** 
-
+1. **Deferred payments**:
 Here the linkID user will be sent an e-mail with a link where he can complete the payment at a later time. This way the user can make the payment and simultaneously add a payment method to his linkID account at later time. The linkID payment will finish and the payment response embedded in the SAML v2.0 authentication response will have a payment state DEFERRED.
+To enable this, set the **allowDeferredPay** in the PaymentContext you pass to linkID.
 
-2. **Show add payment method link**
+2. **Add the payment method in the client**:
+This if this is enabled for the specific payment method type. You do not have to do anything here, the linkID backend configuration for your application/payment merchant will do everything.
 
-In this situation at the end of the mobile client's steps the user will be presented an "Add new payment method" link in the linkID iframe. When selected, a popup will appear and the user will be redirected to the Docdata payment menu where he can complete the payment and simultaneously add a new payment method to his linkID account. The downside of this option is that more and more users will have a popup blocker installed in their browser which makes this flow a little harder.
-
-3. **Return payment menu URL**
-
-This option is similar to the "show add payment method link" option with the difference that linkID will return you the Docdata payment menu URL in the payment response embedded in the SAML v2.0 authentication response. You will then have to redirect the user to that URL. From the Docdata payment menu, the user can be redirect to several URLs depending on the success of the payment ( success, cancelled, error, pending ).
-These return URLs can be configured within the linkID backend with your application configuration.
-You can also choose to override these for each payment individually in the payment context you pass along when starting the payment.
+3. **Add the payment method in the browser**:
+If enabled, the linkID client will show a **continue in browser** button. When the user selects this, linkID will return a **paymentMenuURL** in the PaymentResponse in the AuthenticationResponse.
+It is then your webapp's responsibility to redirect the user to this URL to finalize the payment.
+To enabled this, set the **PaymentAddBrowser** variable in the PaymentContext you pass to linkID to **REDIRECT**. The alternative is to just disable this option.
 
 ### Payment validation time
 
