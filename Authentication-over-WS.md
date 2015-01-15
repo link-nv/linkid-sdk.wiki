@@ -13,6 +13,10 @@ The start operation takes as input:
 * optional language
 * optional user agent, this is for constructing the right QR code URL. e.g. for android chrome this needs to be http://linkidmauthurl/MAUTH/2/.../eA== whilst on iOS this will be linkidmauthurl://MAUTH/2/.../eA==
 * optional force registration flag
+* optional attribute suggestions
+* optional payment context
+* optional linkID callback config
+* optional linkID identity profiles
 
 The response to this will contain:
 * session ID to be used in the poll operation
