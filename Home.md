@@ -23,6 +23,9 @@ Contact the linkID team @ help@linkid.be if you wish to setup your app in the li
 ### Payments
 * [linkID payments](https://github.com/link-nv/linkid-sdk/wiki/Payments)
 
+### Callbacks
+* [linkID callbacks](https://github.com/link-nv/linkid-sdk/wiki/Callbacks)
+
 ### Long term QR
 * [linkID long term QR](https://github.com/link-nv/linkid-sdk/wiki/Long-term-QR)
 
