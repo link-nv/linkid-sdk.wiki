@@ -160,3 +160,10 @@ If you want to create a linkID payment, you simply set the payment context to th
 authenticationContext.setPaymentContext( new PaymentContextDO( 200, Currency.EUR ) );
 ``` 
 Read more about payments [here](https://github.com/link-nv/linkid-sdk/wiki/Payments)
+
+If you want to use the callback feature, you set the callback configuration to the authentication context as follows
+```java
+authenticationContext.setCallback( new CallbackDO( "https://yourdomain.be/callback", null, true ) );
+```
+
+Read moe about callbacks [here](https://github.com/link-nv/linkid-sdk/wiki/Callback)
