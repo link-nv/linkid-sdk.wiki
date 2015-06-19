@@ -49,6 +49,10 @@ If you want to automatically start an authentication, i.e. show the linkID QR co
 There are 2 bindings you can use to integrate with linkID, the SAML v2.0 POST binding or the custom HAWS binding. If you do not specify the data-protocol attribute specifically, the POST binding will be used.
 To use the HAWS binding add **data-protocol=HAWS** to the linkID login link. Use **SAML2** as value for the POST binding if you want to do so explicitly
 
+### data-iframe-width, data-iframe-height
+
+With these 2 optional options you can override the default width/height of the iframe. The default is 265.
+
 ## Layout Options
 
 ### login
