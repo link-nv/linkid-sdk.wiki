@@ -7,7 +7,7 @@ This payment context is optional so you could also use the long term QR codes fo
 
 ## Configuration
 You can customize the authentication and finished message that will be displayed in the mobile app.
-If the LTQR is a payment, the authentication message will not be used as linkID does not allow overriding the main message in the pin view. This is to prevent accidental wrong display of the amount to pay. The message below that payment message can be configured in the PaymentContext.description field.
+If the LTQR is a payment, the authentication message will not be used as linkID does not allow overriding the main message in the pin view. This is to prevent accidental wrong display of the amount to pay. The message below that payment message can be configured in the LinkIDPaymentContext.description field.
 
 The payment context you push to linkID has the same options as mentioned in the [Payments](https://github.com/link-nv/linkid-sdk/wiki/Payments) section. Off course do not all options apply here such as the show add payment method link, validation time.
 
@@ -56,7 +56,7 @@ You'll need to inform a member of the linkID team which one so we can setup ever
 
 ## Java SDK
 
-The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk-saml2/src/main/java/net/link/safeonline/sdk/ws/ltqr/LTQRServiceClientImpl.java
+The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk-saml2/src/main/java/net/link/safeonline/sdk/ws/ltqr/LinkIDLTQRServiceClientImpl.java
 )
 
 You notice 2 constructors, one for the username token, one for the x509 token. The rest should be self explanatory.
