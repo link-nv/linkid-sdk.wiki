@@ -9,12 +9,7 @@ Add following dependencies to your project:
 <dependency>
     <groupId>net.lin-k.linkid.client.sdk</groupId>
 	<artifactId>linkid-sdk</artifactId>
-    <version>2.42</version>
-</dependency>
-<dependency>
-    <groupId>net.lin-k.linkid.client.sdk</groupId>
-	<artifactId>linkid-sdk-saml2</artifactId>
-    <version>2.42</version>
+    <version>2.70</version>
 </dependency>
  ```
 
@@ -26,12 +21,12 @@ The **SDKConfigFilter** filter provides all the magic of loading the key provide
 
  ```xml
     <filter>
-        <filter-name>ConfigFilter</filter-name>
-        <filter-class>net.link.safeonline.sdk.configuration.SDKConfigFilter</filter-class>
+        <filter-name>LinkIDSDKConfigFilter</filter-name>
+        <filter-class>net.link.safeonline.sdk.configuration.LinkIDSDKConfigFilter</filter-class>
     </filter>
 
     <filter-mapping>
-        <filter-name>ConfigFilter</filter-name>
+        <filter-name>LinkIDSDKConfigFilter</filter-name>
         <url-pattern>/*</url-pattern>
 
         <dispatcher>REQUEST</dispatcher>
@@ -120,29 +115,29 @@ The **web.landingPath** in your configuration represents the path of the servlet
 
  ```xml
     <servlet>
-        <servlet-name>AuthLoginServlet</servlet-name>
-        <servlet-class>net.link.safeonline.sdk.auth.servlet.LoginServlet</servlet-class>
+        <servlet-name>LinkIDLoginServlet</servlet-name>
+        <servlet-class>net.link.safeonline.sdk.auth.servlet.LinkIDLoginServlet</servlet-class>
         <init-param>
             <param-name>ErrorPage</param-name>
             <param-value>error</param-value>
         </init-param>
     </servlet>
     <servlet-mapping>
-        <servlet-name>AuthLoginServlet</servlet-name>
+        <servlet-name>LinkIDLoginServlet</servlet-name>
         <url-pattern>/login</url-pattern>
     </servlet-mapping>
  ```
 
 ### Authentication response
 
-When the user has successfully finished the linkID login, the userId, attributes, authentication device, ... will be pushed on the http session. You can access this information using the [LoginManager class](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk/src/main/java/net/link/safeonline/sdk/auth/filter/LoginManager.java)
+When the user has successfully finished the linkID login, the userId, attributes, authentication device, ... will be pushed on the http session. You can access this information using the [LinkIDLoginManager class](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk/src/main/java/net/link/safeonline/sdk/auth/filter/LinkIDLoginManager.java)
 
 ### Customize the authentication context
 
 Customizing the authentication context to show a custom message in the user's linkID mobile client instead of the default "Authentication for <application>", you can override the **InitiateLoginServlet** and override the **configureAuthenticationContext** method and add:
 
 ```java
-authenticationContext.getDeviceContext().put( DeviceContextConstants.CONTEXT_TITLE, 
+authenticationContext.getDeviceContext().put( LinkIDDeviceContextConstants.CONTEXT_TITLE, 
     "Some custom login context" );
 ```
 
@@ -157,13 +152,13 @@ authenticationContext.getSubjectAttributes().put( "custom.attribute", Collection
 
 If you want to create a linkID payment, you simply set the payment context to the authentication context in a similar way as follows
 ```java
-authenticationContext.setPaymentContext( new PaymentContextDO( 200, Currency.EUR ) );
+authenticationContext.setPaymentContext( new LinkIDPaymentContext( 200, LinkIDCurrency.EUR ) );
 ``` 
 Read more about payments [here](https://github.com/link-nv/linkid-sdk/wiki/Payments)
 
 If you want to use the callback feature, you set the callback configuration to the authentication context as follows
 ```java
-authenticationContext.setCallback( new CallbackDO( "https://yourdomain.be/callback", null, true ) );
+authenticationContext.setCallback( new LinkIDCallback( "https://yourdomain.be/callback", null, true ) );
 ```
 
 Read moe about callbacks [here](https://github.com/link-nv/linkid-sdk/wiki/Callback)
