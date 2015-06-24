@@ -16,7 +16,7 @@ linkID provides a reporting WS where you can fetch:
 * list of parkings
 
 The WS clients can be found here:
-* [Java WS Client](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk-saml2/src/main/java/net/link/safeonline/sdk/ws/reporting/ReportingServiceClientImpl.java)
+* [Java WS Client](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk/src/main/java/net/link/safeonline/sdk/ws/reporting/LinkIDReportingServiceClientImpl.java)
 * [.NET WS Client](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet/src/main/cs/ws/reporting/ReportingClientImpl.cs)
 * PHP WS Client: *coming soon*
 
