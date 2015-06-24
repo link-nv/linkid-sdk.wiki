@@ -9,7 +9,7 @@ Add following dependencies to your project:
 <dependency>
     <groupId>net.lin-k.linkid.client.sdk</groupId>
 	<artifactId>linkid-sdk</artifactId>
-    <version>2.70</version>
+    <version>2.71</version>
 </dependency>
  ```
 
