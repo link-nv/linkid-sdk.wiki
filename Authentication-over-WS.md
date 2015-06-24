@@ -45,20 +45,20 @@ Have a look at [ExampleWSServlet](https://github.com/link-nv/linkid-sdk/blob/mas
 
 Start the linkID authentication with:
 ```java
-AuthnSession authnSession = AuthWSUtils.startAuthentication( 
+LinkIDAuthnSession authnSession = LinkIDAuthWSUtils.startAuthentication( 
               config().linkID().app().name(), 
               null, null, null, Locale.ENGLISH, null, false );
 ``` 
 
 Poll the linkID authentication with:
 ```java
-PollResponse<Response> pollResponse = AuthWSUtils.pollAuthentication( 
+LinkIDPollResponse <Response> pollResponse = LinkIDAuthWSUtils.pollAuthentication( 
               authnSession.getSessionId(), Locale.ENGLISH );
 ``` 
 
 You can parse the SAML v2.0 authentication response with:
 ```java
-AuthnResponseDO response = AuthWSUtils.parse(pollResponse.getResponse());
+LinkIDAuthnResponse response = LinkIDAuthWSUtils.parse(pollResponse.getResponse());
 ``` 
 
 # PHP SDK
