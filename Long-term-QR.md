@@ -56,7 +56,7 @@ You'll need to inform a member of the linkID team which one so we can setup ever
 
 ## Java SDK
 
-The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk-saml2/src/main/java/net/link/safeonline/sdk/ws/ltqr/LinkIDLTQRServiceClientImpl.java
+The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk/src/main/java/net/link/safeonline/sdk/ws/ltqr/LinkIDLTQRServiceClientImpl.java
 )
 
 You notice 2 constructors, one for the username token, one for the x509 token. The rest should be self explanatory.
