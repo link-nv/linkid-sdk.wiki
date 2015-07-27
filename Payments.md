@@ -15,14 +15,10 @@ In the payment context, you can specify the following:
 
 If a linkID user wants to make a linkID payment, but has not yet linked a payment method to his linkID account, you have the following options:
 
-1. **Deferred payments**:
-Here the linkID user will be sent an e-mail with a link where he can complete the payment at a later time. This way the user can make the payment and simultaneously add a payment method to his linkID account at later time. The linkID payment will finish and the payment response embedded in the SAML v2.0 authentication response will have a payment state DEFERRED.
-To enable this, set the **allowDeferredPay** in the PaymentContext you pass to linkID.
-
-2. **Add the payment method in the client**:
+1. **Add the payment method in the client**:
 This if this is enabled for the specific payment method type. You do not have to do anything here, the linkID backend configuration for your application/payment merchant will do everything.
 
-3. **Add the payment method in the browser**:
+2. **Add the payment method in the browser**:
 If enabled, the linkID client will show a **continue in browser** button. When the user selects this, linkID will return a **paymentMenuURL** in the PaymentResponse in the AuthenticationResponse.
 It is then your webapp's responsibility to redirect the user to this URL to finalize the payment.
 To enabled this, set the **PaymentAddBrowser** variable in the PaymentContext you pass to linkID to **REDIRECT**. The alternative is to just disable this option.
