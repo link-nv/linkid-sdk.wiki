@@ -31,11 +31,6 @@ Once the linkID javascript has found the linkID login link on your page and pars
 
 ## More options
 
-### data-mobile-force-reg
-
-If the linkID mobile client scans a linkID QR code for the first time, it will always go into account registration mode. If the mobile client already was activated, it will go into authentication mode.
-If you want to force the mobile client to go into account registration mode for some reason, add this attribute to the linkID login link. The value does not matter, the existence of it is enough.
-
 ### data-mobile-no-hide
 
 The linkID login link will automatically get hidden once the authentication request is sent and handled, i.e. the iframe shows the linkID QR code. You can disable this by adding this attribute to the linkID login link. The value does not matter, the existence of it is enough.
