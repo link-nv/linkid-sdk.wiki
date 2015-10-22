@@ -16,7 +16,7 @@ You have 3 lock type options
 
 ## Blocking
 
-Blocking a LTQR code will put all users that scan the code on hold until you unblock it with a change request. This can come in handy in a point of sale situation where you want to reduce time by letting the user already scan the LTQR code whilst the cashier is chaning the LTQR code with the correct payment context.
+Blocking a LTQR code will put all users that scan the code on hold until you unblock it with a change request. This can come in handy in a point of sale situation where you want to reduce time by letting the user already scan the LTQR code whilst the cashier is changing the LTQR code with the correct payment context.
 
 The time you want to keep a user waiting when blocked ( and when waiting for a payment update) can be specified with the polling configuration parameters.
 
