@@ -24,7 +24,8 @@ The time you want to keep a user waiting when blocked ( and when waiting for a p
 
 LTQR codes send out 2 notification topics: 
   * urn:net:lin-k:linkid:topic:ltqr:session:new : a user has scanned the LTQR code
-  * urn:net:lin-k:linkid:topic:ltqr:session:update : a user has finished the LTQR code
+  * urn:net:lin-k:linkid:topic:ltqr:session:cancel : a user has canceled his LTQR code session
+  * urn:net:lin-k:linkid:topic:ltqr:session:update : a user has finished the LTQR code session
 
 The notification will contain the LTQR reference, the LTQR client session ID and if applicable the payment order reference.
 
