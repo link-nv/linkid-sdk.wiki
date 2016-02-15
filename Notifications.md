@@ -34,9 +34,15 @@ The **topic** field will contain an URI with one of following values:
 * urn:net:lin-k:linkid:topic:expired:payment
 * urn:net:lin-k:linkid:topic:mandate:archived
 * urn:net:lin-k:linkid:topic:ltqr:session:new
+* urn:net:lin-k:linkid:topic:ltqr:session:cancel
 * urn:net:lin-k:linkid:topic:ltqr:session:update
 * urn:net:lin-k:linkid:topic:config:update
 * urn:net:lin-k:linkid:topic:payment:update
+* urn:net:lin-k:linkid:topic:authentication:retrieved
+* urn:net:lin-k:linkid:topic:authentication:success
+* urn:net:lin-k:linkid:topic:authentication:payment:finished
+* urn:net:lin-k:linkid:topic:authentication:canceled
+* urn:net:lin-k:linkid:topic:authentication:failed
 
 ## Query parameters
 
