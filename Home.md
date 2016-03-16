@@ -1,6 +1,8 @@
 If you have absolutely no idea what linkID is, please visit [www.linkid.be](http://www.linkid.be) first.
 
-The examples below have been configured to work out of the box against a demo linkID application **example-mobile**
+We have SDKs for [Java](https://github.com/link-nv/linkid-sdk), [PHP](https://github.com/link-nv/linkid-sdk-php) and [.NET](https://github.com/link-nv/linkid-sdk-dotnet).
+
+All communication between your backend and the linkID backend is encrypted, and the SOAP 1.1 messages are signed using WS-Security. The WS-Security X509TokenProfile or UsernameTokenProfile can be used.
 
 Contact the linkID team @ help@linkid.be if you wish to setup your app in the linkID service
 
