@@ -9,7 +9,9 @@ X509TokenProfile and the UsernameTokenProfile.
 
 To setup an application within the linkID system and get credentials to start talking to the API, please contact the linkID team @ help@linkid.be.
 
-There are 2 main categories on how to integrate linkID, online and offline, explained below
+There are 2 main categories on how to integrate linkID, online and offline, explained below.
+It's important to note that linkID payments is a feature which is piggybacked on the authentication flows.
+Have a look at the payment section later on to learn more about the possibilities.
 
 ## Online
 
@@ -17,6 +19,7 @@ Here the linkID authentication session is started by the user clicking a login w
 
 Check following sequence diagram to understand what happens under the hood.
 
+![linkID Synchronous authentication](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-sync.png)
 
 
 ## Offline
