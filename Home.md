@@ -42,3 +42,17 @@ Think of sending an invoice via e-mail, showing a re-usable subscribe action to 
 Check following sequence diagram to understand what happens under the hood.
 
 ![linkID LTQR](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-ltqr.png)
+
+## Notifications
+
+Applications integrated with linkID can subscribe to certain linkID events like payment order updates, LTQR updates, ...
+
+[Learn more about it here.](TODO)
+
+## Callback
+
+Upon finishing a linkID authentication session, you can provide a callback page which the linkID app will open when finished.
+
+Check following sequence diagram to understand what happens under the hood.
+
+![linkID Callback](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-callback.png)
