@@ -71,8 +71,12 @@ linkID provides a WS to fetch a linkID user's attributes.
 
 linkID provides some configuration operations to fetch linkID themes available to an application, certain localization values, ...
 
+## Browser polling
+
+linkID provides an easy-to-use angularJS directive for this.
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/angularJS)
+
 ## Integration examples
 
   * [iOS integration example](https://github.com/link-nv/linkid-example-ios)
   * [angularJS integration example](https://github.com/link-nv/linkid-example-rest)
-
