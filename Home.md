@@ -73,7 +73,7 @@ linkID provides some configuration operations to fetch linkID themes available t
 
 ## Browser polling
 
-linkID provides an easy-to-use angularJS directive for this.
+linkID provides an easy-to-use angularJS directive for this.  
 [Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/angularJS)
 
 ## Integration examples
