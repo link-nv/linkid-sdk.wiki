@@ -53,6 +53,26 @@ Applications integrated with linkID can subscribe to certain linkID events like 
 
 Upon finishing a linkID authentication session, you can provide a callback page which the linkID app will open when finished.
 
+[Learn more about it here.](TODO)
+
 Check following sequence diagram to understand what happens under the hood.
 
 ![linkID Callback](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-callback.png)
+
+## Themes
+
+## Attribute WS
+
+linkID provides a WS to fetch a linkID user's attributes.
+
+[Learn more about it here.](TODO)
+
+## Configuration
+
+linkID provides some configuration operations to fetch linkID themes available to an application, certain localization values, ...
+
+## Integration examples
+
+  * [iOS integration example](https://github.com/link-nv/linkid-example-ios)
+  * [angularJS integration example](https://github.com/link-nv/linkid-example-rest)
+
