@@ -2,9 +2,12 @@ If you have absolutely no idea what linkID is, please visit [www.linkid.be](http
 
 We have SDKs for [Java](https://github.com/link-nv/linkid-sdk), [PHP](https://github.com/link-nv/linkid-sdk-php) and [.NET](https://github.com/link-nv/linkid-sdk-dotnet).
 
-All communication between your backend and the linkID backend is encrypted, and the SOAP 1.1 messages are signed using WS-Security. The WS-Security X509TokenProfile or UsernameTokenProfile can be used.
+All calls to the linkID API need to be authenticated. For this WS-Security is used. You can choose between the 
+X509TokenProfile and the UsernameTokenProfile.
 
-Contact the linkID team @ help@linkid.be if you wish to setup your app in the linkID service
+The WSDL for the linkID API can be found [here](https://service.linkid.be/linkid-ws/linkid31?wsdl)
+
+To setup an application within the linkID system and get credentials to start talking to the API, please contact the linkID team @ help@linkid.be.
 
 ### Getting started
 * [Getting started - Java](https://github.com/link-nv/linkid-sdk/wiki/Getting-Started-with--Java)
