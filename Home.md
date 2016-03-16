@@ -13,7 +13,11 @@ There are 2 main categories on how to integrate linkID, online and offline, expl
 
 ## Online
 
-Here the linkID authentication session is started by the user clicking a login with linkID link in a webapp, mobile client. 
+Here the linkID authentication session is started by the user clicking a login with linkID link in a webapp, mobile client.
+
+Check following sequence diagram to understand what happens under the hood.
+
+
 
 ## Offline
 
