@@ -47,10 +47,6 @@ Upon finishing a linkID authentication session, you can provide a callback page 
 
 [Learn more about it here.](TODO)
 
-Check following sequence diagram to understand what happens under the hood.
-
-![linkID Callback](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-callback.png)
-
 ## Themes
 
 You can customize the log in and payment screens of the linkID mobile app using linkID themes.
