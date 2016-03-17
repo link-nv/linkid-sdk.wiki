@@ -39,7 +39,7 @@ linkID payments are piggybacked on the authentication flow.
 
 Applications integrated with linkID can subscribe to certain linkID events like payment order updates, LTQR updates, ...
 
-[Learn more about it here.](TODO)
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
 
 ## Callback
 
