@@ -1,6 +1,30 @@
 ## Info
 
-Applications integrated with linkID can subscribe to certain linkID events such as:
+Applications integrated with linkID can subscribe to following linkID topics:
+
+* **urn:net:lin-k:linkid:topic:user:remove**
+  * a user which has a subscription to your application was removed
+* **urn:net:lin-k:linkid:topic:user:unsubscribe**
+  * a user which has a subscription to your application removed his subscription 
+* **urn:net:lin-k:linkid:topic:user:attribute:update**
+  * a specific attribute you want to be notification about has been updated by a linkID user
+* **urn:net:lin-k:linkid:topic:user:attribute:remove**
+  * a specific attribute you want to be notification about has been removed by a linkID user
+* **urn:net:lin-k:linkid:topic:user:identity:update**
+* **urn:net:lin-k:linkid:topic:expired:authentication**
+* **urn:net:lin-k:linkid:topic:expired:payment**
+* **urn:net:lin-k:linkid:topic:mandate:archived**
+* **urn:net:lin-k:linkid:topic:ltqr:session:new**
+* **urn:net:lin-k:linkid:topic:ltqr:session:cancel**
+* **urn:net:lin-k:linkid:topic:ltqr:session:update**
+* **urn:net:lin-k:linkid:topic:config:update**
+* **urn:net:lin-k:linkid:topic:payment:update**
+* **urn:net:lin-k:linkid:topic:authentication:retrieved**
+* **urn:net:lin-k:linkid:topic:authentication:success**
+* **urn:net:lin-k:linkid:topic:authentication:payment:finished**
+* **urn:net:lin-k:linkid:topic:authentication:canceled**
+* **urn:net:lin-k:linkid:topic:authentication:failed**
+
 
 * linkID user removed the connection with your application
 * linkID user removed his/her account
