@@ -41,9 +41,18 @@ If the mandate is created, the application can make further payments without use
 
 Optional list of 4 URLs to be specified in case the user adds a creditcard to his linkID account during this payment. In that case, the user will be redirected to the PSP payment menu page which when finished will redirect him to one of these 4 pages, depending on the result (success, canceled, pending, error)
 
-* **Order reference** An order reference which will be used in payment status updates sent from linkID to your webapp. This is optional, if not specified linkID will generate a UUID one for you. The order reference is returned in the PaymentResponse piggybacked on the returned SAML v2.0 authentication response
-* **Payment profile** within the payment configuration in linkID and DocData for your application, you can define multiple payment profiles. These allow for specifying that for example for a certain transaction only credit cards are allowed to be used. This is optional, a default will be configured when setting up your app within the linkID backend.
-* **Payment validation time** payment validation time is the time linkID will wait for validation of the payment transaction.
+#### allowPartial
+
+Allow partial payments, this flag does not make sense if you allow normal payment methods.
+
+#### onlyWallets
+
+Only allow linkID wallets for this payment.
+
+
+
+
+
 
 ### Payments for users with no payment method linked
 
