@@ -99,38 +99,3 @@ What is returned is a Long term QR session containing the
 * the QR code in PNG format
 * the contents of the QR code if that suits you better and you want to create the QR code image yourself.
 * the QR code URL according to the user agent you specified ( the URL will differ for different devices )
-
-
-## Java SDK
-
-The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk/src/main/java/net/link/safeonline/sdk/ws/ltqr/LinkIDLTQRServiceClientImpl.java
-)
-
-You notice 2 constructors, one for the username token, one for the x509 token. The rest should be self explanatory.
-
-## .NET SDK
-
-The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet/src/main/cs/ws/ltqr/LTQRClientImpl.cs)
-
-You notice 2 constructors, one for the username token, one for the x509 token. The rest should be self explanatory.
-
-You can create a long term session for 20EUR in linkID as follows
-```java
-LTQRClient client = new LTQRClientImpl(wsLocation, wsUsername, wsPassword);
-
-PaymentContext paymentContext = new PaymentContext(20000, Currency.EUR, "Custom payment context", orderReference, null);
-DateTime expiryDate = DateTime.Now.AddMonths(3);
-
-LTQRSession session = client.push(paymentContext, false, expiryDate, null);
-```
-You can find an example on its usage [in a simple unit test](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-sdk-dotnet/linkid-sdk-dotnet-test/src/test/cs/TestLTQRClient.cs)
-
-An example on how to deal with notifications from linkID can be found [here](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/LTQRNotification.aspx.cs)
-
-## PHP SDK
-
-The source code of the web service client can be found [here](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/LinkIDLTQRClient.php)
-
-Check out [this example](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/ws/LTQRWSExample.php) on how to use it.
-
-An example on how to deal with notifications from linkID can be found [here](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/LTQRNotification.php)
