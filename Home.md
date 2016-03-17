@@ -45,7 +45,7 @@ Applications integrated with linkID can subscribe to certain linkID events like 
 
 Upon finishing a linkID authentication session, you can provide a callback page which the linkID app will open when finished.
 
-[Learn more about it here.](TODO)
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/Callback)
 
 ## Themes
 
