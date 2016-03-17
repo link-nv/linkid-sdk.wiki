@@ -13,7 +13,7 @@ If a linkID user chooses to continue the payment in his browser ( see Configurat
 
 #### LinkIDPaymentAmount
 
-The amount to be payed. 
+The amount to be payed. The currency can be traditional ( e.g. EUR) in which case the amount is specified in cents ( 100 == 1 EUR ) or in wallet coin type ( see [Wallets](https://github.com/link-nv/linkid-sdk/wiki/Wallets) )
 
 In the payment context, you can specify the following:
 
