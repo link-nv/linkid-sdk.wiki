@@ -13,3 +13,11 @@ the back-end is a REST project in java.
 The project can be found on [this github page](https://github.com/link-nv/linkid-example-rest)
 
 ## Integration
+
+### dependencies
+This angularJS directive needs 4 dependencies to work
+* First of all, angularJS (duh), the lowest version on which it is tested is v1.2.9, the highest 1.5.0.
+* angular-resource
+* The linkIDQR directive, which you can inject using this url: [//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js](//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js)
+* For the styling it requires this css file: [//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css](//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css)
+
