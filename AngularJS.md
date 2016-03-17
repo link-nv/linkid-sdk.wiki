@@ -36,7 +36,7 @@ This angularJS directive requires 4 resources to work:
 
 ### Required Arguments
 
-**The directive requires 3 argument**
+**The directive requires 3 arguments**
 
 * the first is the `initHref` a `String` containing the REST url to start a new linkID authentication/payment and which returns a JSON object containing the `sessionId` and `qrCodeInfo` returned by the linkID servers.
 * The `pollHref` a `String` containing the REST url to poll an existing linkID authentication/payment and returning its current state, the directive automatically adds a query parameter with the `sessionId` returned by the `initHref` call. The query parameter is called `sessionId`. The state should be a JSON object containing the fields of a `LinkIDAuthPollResponse` object.
