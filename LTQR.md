@@ -35,6 +35,27 @@ The notification will contain the LTQR reference, the LTQR client session ID and
 
 Contact a linkID person to setup a subscription to these topics for your application.
 
+## Operations
+
+Following operations can be done for LTQR codes
+
+1. **ltqrPush**: create a LTQR code
+1. **ltqrBulkPush** bulk create multiple LTQR codes
+1. **ltqrChange**: change an existing LTQR code
+1. **ltqrPull**: fetch payment details for a specified LTQR code. You can filter the LTQR sessions you want by ltqrReference, payment order reference, client session IDs.
+1. **ltqrRemove**: remove a LTQR code and all possible made client sessions attached to it
+1. **ltqrInfo**: get info about a LTQR code
+
+The ltqrPull operation will return you a list of **LinkIDLTQRClientSession**s.
+They will contain:
+* The LTQR reference: this is the reference you'll use when changing, removing, ...
+* The client session ID: this is a sessionId for an individual user linkID user session for this LTQR
+* The linkID user ID
+* The LinkIDQRInfo, being the LTQR code image, LTQR code URL, ...
+* The date the session was created
+* The payment state
+* The payment order reference ( if applicable )
+
 ## Configuration
 
 When creating/changing a LTQR code, you'll have to provide a **LinkIDLTQRContent** object which contains the configuration options.
@@ -79,28 +100,6 @@ What is returned is a Long term QR session containing the
 * the contents of the QR code if that suits you better and you want to create the QR code image yourself.
 * the QR code URL according to the user agent you specified ( the URL will differ for different devices )
 
-## Web service
-
-The long term QR web service has 5 operations
-
-1. **push**: create a long term QR code
-1. **change**: change an existing long term QR code
-1. **pull**: fetch payment details for a specified long term QR code. You can filter the LTQR sessions you want by ltqrReference, payment order reference, client session IDs.
-1. **remove**: remove a long term QR code and all possible made client sessions attached to it
-1. **info**: get info about a LTQR code
-
-The pull operation will return you a list of **LTQRClientSession**s.
-They will contain:
-* The long term QR reference
-* The client session ID
-* The linkID user ID
-* The date the session was created
-* The payment state
-* The payment order reference ( if applicable )
-
-As linkID needs to know who is trying to push, pull or remove, this web service needs to be authenticated.
-This can be done using WS-Security with a X509Token or WS-Security with a username token.
-You'll need to inform a member of the linkID team which one so we can setup everything. Our SDKs support both off course.
 
 ## Java SDK
 
