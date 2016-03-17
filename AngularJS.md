@@ -18,7 +18,7 @@ The project can be found on [this github page](https://github.com/link-nv/linkid
 
 This angularJS directive requires 4 resources to work:
 
-* First of all, angularJS (duh), the lowest version on which it is tested is v1.2.9, the highest 1.5.0.
+* First of all, AngularJS (duh), the lowest version on which it is tested is v1.2.9, the highest 1.5.0.
 * `angular-resource`
 * The linkIDQR directive js file
 * The linkIDQR styling file
@@ -34,10 +34,17 @@ This angularJS directive requires 4 resources to work:
 
 ### Required Arguments
 
-**The directive also requires 3 argument**
-* the first is the `initHref` a `String` which contains the REST url to start a new linkID authentication/payment.
-* The `pollHref` a `String` containing the REST url to poll an existing linkID authentication/payment and returns its current state, the directive adds a Queryparameter with the linkIDSessionID.
-* the `onSuccess` argument demands a `function` which will be executed on a successful authentication/payment.
+**The directive requires 3 argument**
+
+* the first is the `initHref` a `String` containing the REST url to start a new linkID authentication/payment and which returns a JSON object containing the `sessionId` and `qrCodeInfo` returned by the linkID servers.
+* The `pollHref` a `String` containing the REST url to poll an existing linkID authentication/payment and returning its current state, the directive automatically adds a query parameter with the `sessionId` returned by the `initHref` call. The query parameter is called `sessionId`. The state should be a JSON object containing the fields of a `LinkIDAuthPollResponse` object.
+* You can pass a `function` as argument to the `onSuccess` which will be executed upon a successful authentication/payment.
+
+    <div linkid-qr init-href="${restPath}/linkid/start"
+         poll-href="${restPath}/linkid/poll"
+         on-success="loginSucceeded()"
+         init-data="payLoad"
+         display-download-buttons="true"></div>
 
 ### integration example
 
