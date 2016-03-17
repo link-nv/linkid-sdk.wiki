@@ -22,3 +22,8 @@ This angularJS directive needs 4 dependencies to work
 * For the styling it requires this css file: `<link rel="stylesheet" href="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css">`
 
 ### integration example
+
+The name of the directive is linkidQr, so integration "goes a little something like this" (trademark runDMC):
+`<whatever data-linkid-qr>` just like that (and that's the way it is).
+
+### Arguments
