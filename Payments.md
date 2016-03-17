@@ -1,6 +1,12 @@
-To use linkID payments, the process is similar to a normal authentication. A payment context is piggybacked in the SAML v2.0 authentication request you send out. Check out the server side document of the [Java SDK](https://github.com/link-nv/linkid-sdk/wiki/Server-side-Java) or the [.NET SDK](https://github.com/link-nv/linkid-sdk/wiki/Server-side-.NET) to know how.
+To create a linkID payment session, you have to piggyback a **LinkIDPaymentContext** on the **LinkIDAuthenticationContext** or the **LinkIDLTQRContent** .
 
-### Payment context
+
+
+## Configuration
+
+#### LinkIDPaymentAmount
+
+The amount to be payed. 
 
 In the payment context, you can specify the following:
 
