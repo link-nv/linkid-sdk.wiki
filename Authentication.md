@@ -22,7 +22,7 @@ Below are the bare minimum calls needed to start and poll a linkID authenticatio
 ```
 LinkIDServiceClient linkIDServiceClient = LinkIDServiceFactory.getLinkIDService( LinkIDConfig.get() );
 
-LinkIDAuthenticationContext context= new LinkIDAuthenticationContext.Builder( LinkIDConfig.get().name() ).build();
+LinkIDAuthenticationContext context = new LinkIDAuthenticationContext.Builder( LinkIDConfig.get().name() ).build();
 
 LinkIDAuthSession linkIDAuthSession = linkIDServiceClient.authStart( context, userAgent );
 
@@ -51,7 +51,9 @@ LinkIDAuthPollResponse pollResponse = linkIDServiceClient.authPoll(sessionId, nu
 
 ```
 $client = new LinkIDClient("service.linkid.be, $username, $password);
+
 $authenticationContext = new LinkIDAuthenticationContext($applicationName);
+
 $linkIDAuthnSession = $client->authStart($authenticationContext, null);
 
 ...
