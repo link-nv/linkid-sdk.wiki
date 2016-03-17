@@ -52,7 +52,7 @@ This angularJS directive requires 4 resources to work:
 ### optional parameters
 
 * `displayDownloadButtons` | `boolean` | _displays download buttons for the linkID app_
-* `initData` | `object` | _This will be added as query parameter during the call to `initHref`_
+* `initData` | `object` | _The object's fields and values will be appended to the `initHref` URL as a series of additional query parameters. This way you can give more context to your server when starting an authentication session._
 * `onQR` | `function` | _This function will be executed when the linkID QR-code is retrieved_
 
 **linkID authenticationStates:**
