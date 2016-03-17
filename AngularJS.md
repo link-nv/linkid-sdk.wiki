@@ -19,21 +19,18 @@ The project can be found on [this github page](https://github.com/link-nv/linkid
 This angularJS directive requires 4 resources to work:
 
 * First of all, angularJS (duh), the lowest version on which it is tested is v1.2.9, the highest 1.5.0.
-* angular-resource
+* `angular-resource`
 * The linkIDQR directive js file
 * The linkIDQR styling file
 
-
-     <head>
-       <link rel="stylesheet" href="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css">
-     <head>
-     <body>
-        ...
-     </body>
-       <script src="<CDN>/angular.js"></script>
-       <script src="<CDN>/angular-resource.js"></script>
-       <script src="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js"></script>
-
+	<head>
+		<link rel="stylesheet" href="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css">
+	<head>
+	<body>
+		...
+		<script src="angular.js"></script>
+		<script src="angular-resource.js"></script>
+		<script src="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js"></script>
 
 ### Required Arguments
 
