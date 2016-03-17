@@ -25,26 +25,21 @@ Applications integrated with linkID can subscribe to following linkID topics:
 * **urn:net:lin-k:linkid:topic:ltqr:session:update**
   * a client session for a LTQR of your application has finished for a linkID user
 * **urn:net:lin-k:linkid:topic:config:update**
+  * internal configuration in linkID was updated, i.e. if new themes were added, identity profiles, ...
 * **urn:net:lin-k:linkid:topic:payment:update**
+  * an update for a payment order is available
 * **urn:net:lin-k:linkid:topic:authentication:retrieved**
+  * linkID authentication session was retrieved by a linkID mobile client (== user scanned the QR code)
 * **urn:net:lin-k:linkid:topic:authentication:success**
+  * linkID authentication session was finalized by a linkID mobile client
 * **urn:net:lin-k:linkid:topic:authentication:payment:finished**
+  * linkID payment session was finalized by a linkID mobile client
 * **urn:net:lin-k:linkid:topic:authentication:canceled**
+  * linkID session was canceled by a linkID mobile client
 * **urn:net:lin-k:linkid:topic:authentication:failed**
+  * linkID session has failed
 
 
-* linkID user removed the connection with your application
-* linkID user removed his/her account
-* linkID user updated a linkID attribute
-* linkID user removed a linkID attribute
-* linkID user removed/update a linkID attribute for an attribute in your app's identity
-* expired and unfinished authentication sessions
-* expired and unfinished payment sessions
-* archived payment mandates
-* LTQR code was scanned
-* LTQR code was finished
-* linkID configuration was updated
-* Payment order state update
 
 If you wish to receive notifications for one of those events, contact a linkID administrator to enable this.
 Note that off course you cannot receive notifications for other applications as the one you own or for attributes that are not enabled for your application
