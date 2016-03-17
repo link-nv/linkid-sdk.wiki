@@ -43,11 +43,10 @@ This angularJS directive requires 4 resources to work:
 * You can pass a `function` as argument to the `onSuccess` which will be executed upon a successful authentication/payment.
 
 ```html
-    <div linkid-qr init-href="${restPath}/linkid/start"
+    <div linkid-qr 
+         init-href="${restPath}/linkid/start"
          poll-href="${restPath}/linkid/poll"
-         on-success="loginSucceeded()"
-         init-data="payLoad"
-         display-download-buttons="true"></div>
+         on-success="loginSucceeded()"></div>
 ```
 
 ### integration example
