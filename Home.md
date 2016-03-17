@@ -68,7 +68,7 @@ These are attributes which the application can then create, read, update, delete
 Think of for example a memberType attribute you wish to push to linkID ( PREMIUM, NORMAL, ... ).
 These attributes could then be used by other applications if given the right to.
 
-[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/DataAttributes)
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/Data-Attributes)
 
 ## Configuration
 
