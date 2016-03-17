@@ -41,8 +41,8 @@ Applications integrated with linkID can subscribe to following linkID topics:
 
 
 
-If you wish to receive notifications for one of those events, contact a linkID administrator to enable this.
-Note that off course you cannot receive notifications for other applications as the one you own or for attributes that are not enabled for your application
+If you wish to receive notifications for one of those events, contact a linkID operator to enable this.
+You can ask to configure multiple notification endpoints for your application if you want this.
 
 The notification will be a simple HTTP GET to a location you agree on with a linkID administrator and will look like this:
 
@@ -50,27 +50,7 @@ The notification will be a simple HTTP GET to a location you agree on with a lin
 
 The query parameters depend on the type of topic.
 
-The **topic** field will contain an URI with one of following values:
-* urn:net:lin-k:linkid:topic:user:remove
-* urn:net:lin-k:linkid:topic:user:unsubscribe
-* urn:net:lin-k:linkid:topic:user:attribute:update
-* urn:net:lin-k:linkid:topic:user:attribute:remove
-* urn:net:lin-k:linkid:topic:user:identity:update
-* urn:net:lin-k:linkid:topic:expired:authentication
-* urn:net:lin-k:linkid:topic:expired:payment
-* urn:net:lin-k:linkid:topic:mandate:archived
-* urn:net:lin-k:linkid:topic:ltqr:session:new
-* urn:net:lin-k:linkid:topic:ltqr:session:cancel
-* urn:net:lin-k:linkid:topic:ltqr:session:update
-* urn:net:lin-k:linkid:topic:config:update
-* urn:net:lin-k:linkid:topic:payment:update
-* urn:net:lin-k:linkid:topic:authentication:retrieved
-* urn:net:lin-k:linkid:topic:authentication:success
-* urn:net:lin-k:linkid:topic:authentication:payment:finished
-* urn:net:lin-k:linkid:topic:authentication:canceled
-* urn:net:lin-k:linkid:topic:authentication:failed
-
 ## Query parameters
 
-The SDKs provide a util class for parsing the linkID notification message:
-  * [Java](https://github.com/link-nv/linkid-sdk/blob/master/linkid-sdk/src/main/java/net/link/safeonline/sdk/util/LinkIDNotificationMessage.java)
+The SDK provide a **LinkIDNotificationConstants** class for all query parameter constants and a **LinkIDNotificationMessage** convenience class that'll parse the query parameters in the notification poke
+
