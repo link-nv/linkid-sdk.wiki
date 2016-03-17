@@ -34,6 +34,13 @@ linkID payments are piggybacked on the authentication flow.
 
 [Learn more about the possibilities here.](https://github.com/link-nv/linkid-sdk/wiki/Payments)
 
+## Wallets
+
+linkID has a concept called wallets, which allows applications to enroll linkID users for a specific wallet, add credit to that wallet, allow a user to pay with credit from a certain wallet, ...
+
+You can ask a linkID operator to create a wallet organization. You can request to give permission to other applications to enroll, add credit, remove credit, fetch reports, ...
+
+[Learn more about the possibilities here.](https://github.com/link-nv/linkid-sdk/wiki/Wallets)
 
 ## Notifications
 
