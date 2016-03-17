@@ -17,7 +17,7 @@ Have a look at the payment section later on to learn more about the possibilitie
 
 Here the linkID authentication session is started by the user clicking a login with linkID link in a webapp, mobile client.
 
-[Learn more about the possibilities here.](TODO)
+[Learn more about the possibilities here.](https://github.com/link-nv/linkid-sdk/wiki/authentication)
 
 ## Offline
 
