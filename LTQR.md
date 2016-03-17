@@ -51,18 +51,24 @@ If you are using the blocking mode for your LTQR, being you want the linkID user
 A second poll interval can be specified here if your LTQR is a configuration for a linkID payment session.
 Here you configure how long and how frequent the linkID mobile app will poll the linkID backend via the **paymentPollAttempts** and **paymentPollInterval** parameters. The latter being specified in seconds
 
-### Messages
-
-You can customize the authentication and finished message that will be displayed in the mobile app.
-If the LTQR is a payment, the authentication message will not be used as linkID does not allow overriding the main message in the pin view. This is to prevent accidental wrong display of the amount to pay. The message below that payment message can be configured in the LinkIDPaymentContext.description field.
-
-### Payment context
-
-The payment context you push to linkID has the same options as mentioned in the [Payments](https://github.com/link-nv/linkid-sdk/wiki/Payments) section. Off course do not all options apply here such as the show add payment method link, validation time.
-
-### Expiry
+#### Expiry
 
 You can also set an expiry date or and expiry duration. Specifying both makes no sense but if you do so the expiry date will be used. The expiry duration is expressed in seconds.
+
+#### waitForUnblock
+
+Mark the LTQR as going to blocking mode whenever a user scans the LTQR code, until you make a **ltqrChange** request for it.
+
+#### LinkIDFavoritesConfiguration
+
+If you want to, you can offer the option to the linkID user to save the LTQR linkID configuration for future use by specifying a LinkIDFavoritesConfiguration.
+When doing so, the user will be presented with a Bookmark button in the upper right corner of the final screen of the linkID mobile app.
+
+#### notificationLocation
+
+This is an optional override for linkID to send notifications to regarding this specific LTQR code. If you don't the default location configured for your linkID application will be used.
+
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
 
 
 
