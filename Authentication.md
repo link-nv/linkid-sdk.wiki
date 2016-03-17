@@ -116,3 +116,20 @@ linkID defaults to respectively
   * https://service.linkid.be/linkid-mobile/#/external/cb-success
   * https://service.linkid.be/linkid-mobile/#/external/cb-error
   * https://service.linkid.be/linkid-mobile/#/external/cb-cancel
+
+#### attributeSuggestions
+
+Attribute suggestions are a way where you can provide default values for attributes in the identity profile for the linkID session. 
+For example, for a linkID session, you want an identity profile with the mobile phone attributes required.
+But for certain users you already have this data in your local database, yet for others you have not.
+To facilitate the login process you can provide this in the attribute suggestions and linkID will, if the linkID user data does not have the mobile phone attribute yet, default the missing attribute value to this.
+
+#### paymentContext
+
+Specify this to have your linkID authentication session be a linkID payment session.   
+[Read more about linkID payments here](https://github.com/link-nv/linkid-sdk/wiki/Payments)
+
+#### callback
+
+If you wish to let the linkID user land on a callback page after he has finished the linkID session, you can provide this here.   
+[Read more about linkID callbacks here](https://github.com/link-nv/linkid-sdk/wiki/Callback)
