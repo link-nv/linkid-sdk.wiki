@@ -4,6 +4,8 @@ Wallets are alternative payment methods which can be given to a user by applicat
 These wallets are not limited to traditional currencies but can also define custom wallet coin types.
 To request such a custom wallet coin type, contact a linkID operator.
 
+## Partial payment
+
 For a linkID payment, you can specify if only wallets can be used, and if a payment amount is allowed to be payed partial.
 This can be useful if your webshop has other payment providers it uses and you wish to allow the linkID user to pay partially for it with the linkID wallet.
 If this is the case, you must explicitly **commit** or **release** the wallet transaction.
