@@ -52,5 +52,5 @@ Only allow linkID wallets for this payment.
 
 ## Notifications
 
-When a PSP has an update for a certain payment order, you can get a notification via the LinkIDNoticicationTopic **urn:net:lin-k:linkid:topic:payment:update**
+When a PSP has an update for a certain payment order, you can get a notification via the LinkIDNoticicationTopic **urn:net:lin-k:linkid:topic:payment:update**  
 [Have a look here for more info](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
