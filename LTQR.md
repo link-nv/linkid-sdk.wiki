@@ -1,3 +1,7 @@
+## Sequence diagram
+
+![linkID LTQR](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-ltqr.png)
+
 ## Info 
 
 linkID provides the ability for you to push a configuration of a linkID authentication/payment. We call this a long term QR code (LTQR). Such a code will once scanned be converted to a linkID authentication/payment session. This way you can use the LTQR code to send a payment to customers via alternative channels like e-mails, a post, ... .
