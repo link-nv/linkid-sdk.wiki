@@ -49,3 +49,7 @@ just like that (and that's the way it is).
 * `onRetrieved` | `function` | _This function will be executed when the user has scanned the linkID QR-code and the session is retreived_
 * `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
 * `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
+
+* `loadText` | `String` | _When the session is retreived, this text will appear_
+* `autoLoad` | `boolean` | _Start the linkID authentication/payment on pageLoad_
+* `continueInBrowserInfo` | `String` | _This text will be displayed when a payment method is added in browser_
