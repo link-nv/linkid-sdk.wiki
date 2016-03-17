@@ -59,13 +59,7 @@ Upon finishing a linkID authentication session, you can provide a callback page 
 You can customize the log in and payment screens of the linkID mobile app using linkID themes.
 Beside your application logo, you can configure multiple themes which can have a different background, fallback background color, text color.
 
-[Learn more about it here.](TODO)
-
-## Attribute WS
-
-linkID provides a WS to fetch a linkID user's attributes.
-
-[Learn more about it here.](TODO)
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/Themes)
 
 ## Data WS
 
@@ -74,7 +68,7 @@ These are attributes which the application can then create, read, update, delete
 Think of for example a memberType attribute you wish to push to linkID ( PREMIUM, NORMAL, ... ).
 These attributes could then be used by other applications if given the right to.
 
-[Learn more about it here.](TODO)
+[Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/DataAttributes)
 
 ## Configuration
 
