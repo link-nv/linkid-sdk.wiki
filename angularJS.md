@@ -21,9 +21,17 @@ This angularJS directive needs 4 dependencies to work
 * The linkIDQR directive, which you can inject using this url: `<script src="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js"></script>`
 * For the styling it requires this css file: `<link rel="stylesheet" href="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css">`
 
+### Required Arguments
+
+**The directive also requires 3 argument**
+* the first is the `initHref` a `String` which contains the REST url to start a new linkID authentication/payment.
+* The `pollHref` a `String` containing the REST url to poll an existing linkID authentication/payment and returns its current state, the directive adds a Queryparameter with the linkIDSessionID.
+* the `onSuccess` argument demands a `function` which will be executed on a successful authentication/payment.
+
 ### integration example
 
 The name of the directive is linkidQr, so integration "goes a little something like this" (trademark runDMC):
-`<whatever data-linkid-qr>` just like that (and that's the way it is).
-
-### Arguments
+`<whatever data-linkid-qr></whatever>` 
+Together with the required arguments: 
+`<whatever data-linkid-qr data-init-href="/mypath/restv1/start" data-poll-href="/mypath/restv1/poll" data-on-success="yourSuccessFunction()"></whatever>` 
+just like that (and that's the way it is).
