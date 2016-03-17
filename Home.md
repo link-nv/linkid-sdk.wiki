@@ -32,7 +32,7 @@ Think of sending an invoice via e-mail, showing a re-usable subscribe action to 
 
 linkID payments are piggybacked on the authentication flow.
 
-[Learn more about the possibilities here.](TODO)
+[Learn more about the possibilities here.](https://github.com/link-nv/linkid-sdk/wiki/Payments)
 
 
 ## Notifications
