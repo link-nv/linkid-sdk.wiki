@@ -67,6 +67,15 @@ linkID provides a WS to fetch a linkID user's attributes.
 
 [Learn more about it here.](TODO)
 
+## Data WS
+
+linkID provides a feature where an application ask a linkID operator to define certain data attributes.
+These are attributes which the application can then create, read, update, delete without the user having to give permission for it. The only requirement is that the user has an active subscription to the application.
+Think of for example a memberType attribute you wish to push to linkID ( PREMIUM, NORMAL, ... ).
+These attributes could then be used by other applications if given the right to.
+
+[Learn more about it here.](TODO)
+
 ## Configuration
 
 linkID provides some configuration operations to fetch linkID themes available to an application, certain localization values, ...
