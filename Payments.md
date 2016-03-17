@@ -15,11 +15,15 @@ If a linkID user chooses to continue the payment in his browser ( see Configurat
 
 The amount to be payed. The currency can be traditional ( e.g. EUR) in which case the amount is specified in cents ( 100 == 1 EUR ) or in wallet coin type ( see [Wallets](https://github.com/link-nv/linkid-sdk/wiki/Wallets) )
 
-In the payment context, you can specify the following:
+#### description
 
-* **Amount** amount to pay, expressed in cents so amount of 100 == 1 EUR
-* **Currency** currency to pay in, only EUR is supported for now
-* **Payment description**  linkID will allways first show a default, non modifiable payment description in the mobile app. This to ensure that the web application cannot by accident show a wrong payment amount to the user. The optional payment description can be used to add some extra meaningful context to the payment transaction. This is optional.
+An optional description regarding the content of what is being payed for. Will be displayed in the client, as in the payment confirmation e-mail and the linkID user's activity feed.
+
+#### payment profile
+
+For each linkID application, multiple payment profiles can be configured, e.g. for certain payments only creditcards are allowed, for others creditcards and SEPA is allowed, ... .
+You can override the default payment profile with this property.
+
 * **Order reference** An order reference which will be used in payment status updates sent from linkID to your webapp. This is optional, if not specified linkID will generate a UUID one for you. The order reference is returned in the PaymentResponse piggybacked on the returned SAML v2.0 authentication response
 * **Payment profile** within the payment configuration in linkID and DocData for your application, you can define multiple payment profiles. These allow for specifying that for example for a certain transaction only credit cards are allowed to be used. This is optional, a default will be configured when setting up your app within the linkID backend.
 * **Payment validation time** payment validation time is the time linkID will wait for validation of the payment transaction.
