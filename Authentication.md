@@ -17,7 +17,7 @@ Once the user has completed the authentication process, the **LinkIDAuthnRespons
 
 Below are the bare minimum calls needed to start and poll a linkID authentication session.
 
-### Java
+#### Java
 
 ```java
 LinkIDServiceClient linkIDServiceClient = LinkIDServiceFactory.getLinkIDService( LinkIDConfig.get() );
@@ -32,7 +32,7 @@ LinkIDAuthPollResponse pollResponse = linkIDServiceClient.authPoll( sessionId, n
 
 ```
 
-### .NET
+#### .NET
 
 ```C#
 LinkIDServiceClient linkIDServiceClient = new LinkIDServiceClientImpl("service.linkid.be", username, password);
@@ -47,7 +47,7 @@ LinkIDAuthSession linkIDAuthSession = authStart(context, HttpContext.Current.Req
 LinkIDAuthPollResponse pollResponse = linkIDServiceClient.authPoll(sessionId, null);
 ```
 
-### PHP
+#### PHP
 
 ```php
 $client = new LinkIDClient("service.linkid.be, $username, $password);
@@ -64,3 +64,55 @@ LinkIDAuthPollResponse pollResponse = $client.authPoll($sessionId, null);
 ## LinkIDAuthenticationContext
 
 This is the object that defines the configuration of the authentication session.
+All parameters are optional except for the applicationName.
+
+#### applicationName
+
+The technical name of the linkID application you are creating a linkID session for. This name will be supplied to you from a linkID operator when he has setup your linkID application configuration.
+
+#### language
+
+The language for this linkID session. For this we except the language in the 2 letter ISO 639-1 code format
+
+#### authenticationMessage
+
+A custom authentication message to be displayed on the linkID mobile client.
+
+**Note** that this field will be ignored if you are creating a payment linkID session.
+We do not allow to override this in the case of a payment to ensure the user is guaranteed to see a message with the valid amount to be payed. In this case you can use the LinkIDPaymentContext.description field for additional info.
+
+#### finishedMessage
+
+A custom message to be displayed when the linkID mobile client has finished the session.
+
+#### identityProfile
+
+A custom identify profile you wish to use for this session.
+Identity profiles define a set of attributes you require the user to provide to you before finalizing his session. When creating your linkID application configuration via a linkID operator ( or afterwards ) you can request several identity profiles suited for different situations.
+
+For example during a signup process, you'd maybe want to only ask minimal info such as e-mail, firstName, lastName. But during a payment process, you'd want to also receive mobile, address, ...
+
+#### sessionExpiryOverride
+
+Each linkID session has an expiration date. By default this is 15 minutes. If you wish to change this, you can use this value. The value is provided in seconds
+
+#### theme
+
+Here you can specify a specific theme for this linkID session.  
+[Read more about themes here](https://github.com/link-nv/linkid-sdk/wiki/Themes)
+
+#### notificationLocation
+
+If you wish to receive linkID notifications for this session at a different endpoint than the default configuration in your application, you can specify this here.   
+[Read more about notifications here](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
+
+#### mobileLandingSuccess, mobileLandingError, mobileLandingCancel
+
+These landing pages only apply if you are starting a linkID session from a iOS mobile browser.
+Due to the way iOS works, it's not possible to land back on the page that started the linkID session.
+You can define custom landing pages for this situation to get your user where he should be in your webapp.
+
+linkID defaults to respectively
+  * https://service.linkid.be/linkid-mobile/#/external/cb-success
+  * https://service.linkid.be/linkid-mobile/#/external/cb-error
+  * https://service.linkid.be/linkid-mobile/#/external/cb-cancel
