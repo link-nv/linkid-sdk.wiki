@@ -1,5 +1,12 @@
+## Info
+
 To create a linkID payment session, you have to piggyback a **LinkIDPaymentContext** on the **LinkIDAuthenticationContext** or the **LinkIDLTQRContent** .
 
+The flow is the same as a linkID authentication session with the exception that you'll receive an asynchronous payment poke whenever the payment has been completed ( or failed ).
+
+When polling linkID, you'll have to monitor the value of the **LinkIDPaymentState** property in the **LinkIDAuthPollResponse** for the state of the payment.
+
+If a linkID user chooses to continue the payment in his browser ( see Configuration ), the **paymentMenuURL** will be filled in and you'll have to redirect the user to there.
 
 
 ## Configuration
