@@ -1,3 +1,9 @@
+## Sequence diagram
+
+![linkID Callback](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-callback.png)
+
+## Info
+
 The linkID callback feature allows you to provide a location for the linkID mobile app to land on when the user has finished his linkID session. From here you can for example ask some extra questions, show a customized payment finished webpage, ...
 
 You can even start a new linkID authentication / payment from here if you like.
