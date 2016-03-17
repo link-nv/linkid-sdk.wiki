@@ -11,12 +11,19 @@ Applications integrated with linkID can subscribe to following linkID topics:
 * **urn:net:lin-k:linkid:topic:user:attribute:remove**
   * a specific attribute you want to be notification about has been removed by a linkID user
 * **urn:net:lin-k:linkid:topic:user:identity:update**
+  * an attribute in one of the identity profiles attached to your application has been modified or removed for a linkID user
 * **urn:net:lin-k:linkid:topic:expired:authentication**
+  * a linkID authentication session has expired
 * **urn:net:lin-k:linkid:topic:expired:payment**
+  * a linkID payment session has expired
 * **urn:net:lin-k:linkid:topic:mandate:archived**
+  * a linkID user's payment mandate has been archived
 * **urn:net:lin-k:linkid:topic:ltqr:session:new**
+  * a new client session was started for a LTQR of your application
 * **urn:net:lin-k:linkid:topic:ltqr:session:cancel**
+  * a client session for a LTQR of your application was canceled by a linkID user
 * **urn:net:lin-k:linkid:topic:ltqr:session:update**
+  * a client session for a LTQR of your application has finished for a linkID user
 * **urn:net:lin-k:linkid:topic:config:update**
 * **urn:net:lin-k:linkid:topic:payment:update**
 * **urn:net:lin-k:linkid:topic:authentication:retrieved**
