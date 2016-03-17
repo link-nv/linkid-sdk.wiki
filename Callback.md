@@ -14,10 +14,6 @@ You can even start a new linkID authentication / payment from here if you like.
 * **appSessionId** : optional sessionId you can provide to load in session state before linkID was started
 * **inApp** : display the location inApp (webView) or via the client's browser
 
-## Sequence diagram
-
-![Sequence diagram](https://raw.githubusercontent.com/link-nv/linkid-sdk/master/images/linkid-callback.png)
-
 ## Callback URL
 
 Here's an example of a callback URL:
