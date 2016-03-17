@@ -50,35 +50,7 @@ Allow partial payments, this flag does not make sense if you allow normal paymen
 Only allow linkID wallets for this payment.
 
 
+## Notifications
 
-
-
-
-### Payments for users with no payment method linked
-
-If a linkID user wants to make a linkID payment, but has not yet linked a payment method to his linkID account, you have the following options:
-
-1. **Add the payment method in the client**:
-This if this is enabled for the specific payment method type. You do not have to do anything here, the linkID backend configuration for your application/payment merchant will do everything.
-
-2. **Add the payment method in the browser**:
-If enabled, the linkID client will show a **continue in browser** button. When the user selects this, linkID will return a **paymentMenuURL** in the PaymentResponse in the AuthenticationResponse.
-It is then your webapp's responsibility to redirect the user to this URL to finalize the payment.
-To enabled this, set the **PaymentAddBrowser** variable in the PaymentContext you pass to linkID to **REDIRECT**. The alternative is to just disable this option.
-
-### Payment validation time
-
-Depending on the type of payment method, validation of the payment transaction can take more time than you want. Depending on your needs you can optionally make linkID wait a bit longer or not wait at all. By default linkID waits 5 seconds.
-
-Either way, when linkID receives a notification that the payment transaction has been validated, it can inform your webapp of this. For this we will need to know where we can do this. Consult a linkID guy to configure this for your app.
-
-We will notify you via a simple HTTP GET as follows
-```
-https://your.host.com/site/paymentUpdate?orderRef=132456-78996-4563-45636
-```
-You then need to request detailed payment information for that transaction using the linkID payment web service.
-
-Check out following examples for more detail:
-* [Java example](https://github.com/link-nv/linkid-sdk/blob/master/examples/example-mobile/src/main/java/net/link/safeonline/sdk/example/mobile/PaymentStateChangedServlet.java)
-* [.NET example](https://github.com/link-nv/linkid-sdk-dotnet/blob/master/linkid-example/linkid-example/PaymentStateChanged.aspx.cs)
-* [PHP example](https://github.com/link-nv/linkid-sdk-php/blob/master/linkid-sdk-php/examples/PaymentStateChanged.php)
+When a PSP has an update for a certain payment order, you can get a notification via the LinkIDNoticicationTopic **urn:net:lin-k:linkid:topic:payment:update**
+[Have a look here for more info](https://github.com/link-nv/linkid-sdk/wiki/Notifications)
