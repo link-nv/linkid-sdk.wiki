@@ -17,12 +17,6 @@ Have a look at the payment section later on to learn more about the possibilitie
 
 Here the linkID authentication session is started by the user clicking a login with linkID link in a webapp, mobile client.
 
-Check following sequence diagram to understand what happens under the hood.
-
-![linkID Synchronous authentication](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-sync.png)
-
-#### linkID authentication options
-
 [Learn more about the possibilities here.](TODO)
 
 #### linkID payment
@@ -38,10 +32,6 @@ When a linkID user scans this code, a new linkID authentication session is creat
 Think of sending an invoice via e-mail, showing a re-usable subscribe action to be displayed on a poster in a public space, ...
 
 [Learn more about the possibilities here.](TODO)
-
-Check following sequence diagram to understand what happens under the hood.
-
-![linkID LTQR](https://github.com/link-nv/linkid-sdk/blob/master/images/linkid-ltqr.png)
 
 ## Notifications
 
