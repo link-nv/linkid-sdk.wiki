@@ -15,11 +15,13 @@ The project can be found on [this github page](https://github.com/link-nv/linkid
 ## Integration
 
 ### dependencies
-This angularJS directive needs 4 dependencies to work
+
+This angularJS directive requires 4 resources to work:
+
 * First of all, angularJS (duh), the lowest version on which it is tested is v1.2.9, the highest 1.5.0.
 * angular-resource
-* The linkIDQR directive
-* For the styling it requires this css file: `linkid-qr-1.0.0.css`
+* The linkIDQR directive js file
+* The linkIDQR styling file
 
 
      <head>
