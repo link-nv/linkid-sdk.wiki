@@ -16,9 +16,9 @@ You can even start a new linkID authentication / payment from here if you like.
 
 Here's an example of a callback URL:
 
-``
+```
 https://<yourdomain/callback?appId=<your-app>&responseId=03379D4E-5F20-4FBD-8463-A91AC05958BD&language=en
-``
+```
 
 The SDKs provide a **LinkIDCallbackResponse** class to parse these parameters.
 
