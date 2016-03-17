@@ -34,5 +34,19 @@ Following permissions are available
 
 The wallet logo to be shown to the linkID user
 
-##### expiration
+#### expiration
 
+Expressed in seconds this will auto release wallet transaction credit for partial payments that has not been released yet. If set to 0, it will never be auto released.
+
+#### sticky
+
+If set to true, this will make sure the wallet will always be shown in the list of linkID payment methods during a linkID payment session. Even if there is no credit on it.
+
+#### autoEnroll
+
+If set to true, this will automatically give a linkID user a wallet if not yet so whenever the user starts a linkID payment session for an authentication that has permission to use the wallet organization
+
+#### balance wallet policy
+
+This policy implicates wallet instances of your wallet organization will have a specific balance in a specific currency or wallet coin ID.
+You can also define an initial balance here which will be used when the autoEnroll option is set and a linkID user is awarded a wallet.
