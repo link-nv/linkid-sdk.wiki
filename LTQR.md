@@ -4,7 +4,7 @@
 
 ## Info 
 
-linkID provides the ability for you to push a configuration of a linkID authentication/payment. We call this a long term QR code (LTQR). Such a code will once scanned be converted to a linkID authentication/payment session. This way you can use the LTQR code to send a payment to customers via alternative channels like e-mails, a post, ... .
+linkID provides the ability for you to push a configuration of a linkID session. We call this a Long Term QR code (LTQR). Such a code will once scanned be converted to a linkID session. This way you can use the LTQR code to send a payment to customers via alternative channels like e-mails, a banner in a public space, ... .
 
 This payment context is optional so you could also use the long term QR codes for cases like printing out a static code to have users sign up to e.g. a newsletter, ...
 
@@ -36,6 +36,20 @@ The notification will contain the LTQR reference, the LTQR client session ID and
 Contact a linkID person to setup a subscription to these topics for your application.
 
 ## Configuration
+
+When creating/changing a LTQR code, you'll have to provide a **LinkIDLTQRContent** object which contains the configuration options.
+
+LTQR codes have the same configuration options as an online linkID authentication session.
+[Have a look here to learn more](https://github.com/link-nv/linkid-sdk/wiki/Authentication#linkidauthenticationcontext)
+
+Additionally, following configuration options apply to LTQR codes
+
+#### LinkIDLTQRPollingConfiguration
+
+If you are using the blocking mode for your LTQR, being you want the linkID user to be put on hold when he scans your LTQR code until you make a **ltqrChange** request to it, then you can configure the polling interval. This is the linkID mobile app polling the linkID backend for an update on if the LTQR has been unblocked yet. This configuration is specified as **pollAttempts** and **pollInterval** with the interval being specified in seconds
+
+A second poll interval can be specified here if your LTQR is a configuration for a linkID payment session.
+Here you configure how long and how frequent the linkID mobile app will poll the linkID backend via the **paymentPollAttempts** and **paymentPollInterval** parameters. The latter being specified in seconds
 
 ### Messages
 
