@@ -23,6 +23,7 @@ This angularJS directive requires 4 resources to work:
 * The linkIDQR directive js file
 * The linkIDQR styling file
 
+```html
 	<head>
 		<link rel="stylesheet" href="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css">
 	<head>
@@ -31,6 +32,7 @@ This angularJS directive requires 4 resources to work:
 		<script src="angular.js"></script>
 		<script src="angular-resource.js"></script>
 		<script src="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js"></script>
+```
 
 ### Required Arguments
 
@@ -40,11 +42,13 @@ This angularJS directive requires 4 resources to work:
 * The `pollHref` a `String` containing the REST url to poll an existing linkID authentication/payment and returning its current state, the directive automatically adds a query parameter with the `sessionId` returned by the `initHref` call. The query parameter is called `sessionId`. The state should be a JSON object containing the fields of a `LinkIDAuthPollResponse` object.
 * You can pass a `function` as argument to the `onSuccess` which will be executed upon a successful authentication/payment.
 
+```html
     <div linkid-qr init-href="${restPath}/linkid/start"
          poll-href="${restPath}/linkid/poll"
          on-success="loginSucceeded()"
          init-data="payLoad"
          display-download-buttons="true"></div>
+```
 
 ### integration example
 
