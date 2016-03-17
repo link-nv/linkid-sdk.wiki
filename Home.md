@@ -64,6 +64,8 @@ Check following sequence diagram to understand what happens under the hood.
 You can customize the log in and payment screens of the linkID mobile app using linkID themes.
 Beside your application logo, you can configure multiple themes which can have a different background, fallback background color, text color.
 
+[Learn more about it here.](TODO)
+
 ## Attribute WS
 
 linkID provides a WS to fetch a linkID user's attributes.
