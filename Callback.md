@@ -10,7 +10,7 @@ You can even start a new linkID authentication / payment from here if you like.
 
 ## Sequence diagram
 
-![Sequence diagram](https://raw.githubusercontent.com/link-nv/linkid-sdk/master/linkid-callback-flow.png)
+![Sequence diagram](https://raw.githubusercontent.com/link-nv/linkid-sdk/master/images/linkid-callback.png)
 
 ## Callback URL
 
