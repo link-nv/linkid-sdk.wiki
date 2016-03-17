@@ -70,12 +70,6 @@ These attributes could then be used by other applications if given the right to.
 
 [Learn more about it here.](https://github.com/link-nv/linkid-sdk/wiki/Data-Attributes)
 
-## Configuration
-
-linkID provides some configuration operations to fetch linkID themes available to an application, certain localization values, ...
-
-[Learn more about it here.](TODO)
-
 ## Browser polling
 
 linkID provides an easy-to-use angularJS directive for this.  
