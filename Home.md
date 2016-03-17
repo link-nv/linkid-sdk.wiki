@@ -26,7 +26,7 @@ When a linkID user scans this code, a new linkID authentication session is creat
 
 Think of sending an invoice via e-mail, showing a re-usable subscribe action to be displayed on a poster in a public space, ...
 
-[Learn more about the possibilities here.](TODO)
+[Learn more about the possibilities here.](https://github.com/link-nv/linkid-sdk/wiki/LTQR)
 
 ## Payments
 
