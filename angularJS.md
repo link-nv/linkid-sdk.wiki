@@ -35,3 +35,17 @@ The name of the directive is linkidQr, so integration "goes a little something l
 Together with the required arguments: 
 `<whatever data-linkid-qr data-init-href="/mypath/restv1/start" data-poll-href="/mypath/restv1/poll" data-on-success="yourSuccessFunction()"></whatever>` 
 just like that (and that's the way it is).
+
+### optional parameters
+
+* `displayDownloadButtons` | `boolean` | _displays download buttons for the linkID app_
+* `initData` | `object` | _This will be added as Queryparameter in the initHref_
+* `onQR` | `function` | _This function will be executed when the linkID QR-code is retreived_
+
+**linkID authenticationStates:**
+* `onFailed` | `function` | _This function will be executed when the authentication/payment failed_
+* `onFaionExpiredled` | `function` | _This function will be executed when the authentication/payment expires(default 15min)_
+* `onPaymentAdd` | `function` | _This function will be executed when a user wants to add a new payment card to his linkID account in his browser_
+* `onRetrieved` | `function` | _This function will be executed when the user has scanned the linkID QR-code and the session is retreived_
+* `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
+* `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
