@@ -56,4 +56,4 @@ The SDK provide a **LinkIDNotificationConstants** class for all query parameter 
 
 ## Response
 
-linkID expects a HTTP Status code 200 or 202 for these pokes, if not linkID will retry a couple of times.
+linkID expects a HTTP Status code 200 or 202 for these pokes, if not linkID will retry a couple of times with some delay in between.
