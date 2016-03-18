@@ -54,3 +54,6 @@ The query parameters depend on the type of topic.
 
 The SDK provide a **LinkIDNotificationConstants** class for all query parameter constants and a **LinkIDNotificationMessage** convenience class that'll parse the query parameters in the notification poke
 
+## Response
+
+linkID expects a HTTP Status code 200 or 202 for these pokes, if not linkID will retry a couple of times.
