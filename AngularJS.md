@@ -65,4 +65,3 @@ This angularJS directive requires 4 resources to work:
 
 * `loadText` | `String` | _When the session is retrieved, this text will appear_
 * `autoLoad` | `boolean` | _Start the linkID authentication/payment on pageLoad_
-* `continueInBrowserInfo` | `String` | _This text will be displayed when a payment method is added in browser_
