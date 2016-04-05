@@ -55,14 +55,14 @@ Don't forget to add the linkIDQR module dependency to your app.js.
 
 ### optional parameters
 
-**linkID authenticationStates:**
+**other linkID authentication states:**
 * `onFailed` | `function` | _This function will be executed when the authentication/payment failed_
 * `onExpired` | `function` | _This function will be executed when the authentication/payment expires(default 15min)_
 * `onRetrieved` | `function` | _This function will be executed when the user has scanned the linkID QR-code and the session is retrieved_
 * `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
 * `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
 
-All of these functions have an optional parameter called state  
+All of the authentication state functions have an optional parameter called state  
 eg. `on-success="loginSucceeded(state)"`, in which the returned authentication/payment object is passed through. This could be useful for custom error messages if the authentication/payment failed. Using this object to pass other authentication/payment information is not recommended.
 
 **other optional attributes include:**
