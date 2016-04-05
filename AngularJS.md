@@ -65,6 +65,7 @@ Don't forget to add the linkIDQR module dependency to your app.js.
 * `onRetrieved` | `function` | _This function will be executed when the user has scanned the linkID QR-code and the session is retrieved_
 * `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
 * `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
-
+**other optional attributes include:**
 * `loadText` | `String` | _When the session is retrieved, this text will appear_
 * `autoLoad` | `boolean` | _Start the linkID authentication/payment on pageLoad_
+* `startQr` | `boolean` | _Use QR-code as authentication, even on mobile_
