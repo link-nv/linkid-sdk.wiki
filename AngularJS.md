@@ -34,6 +34,10 @@ This angularJS directive requires 4 resources to work:
 		<script src="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js"></script>
 ```
 
+Don't forget to add the linkIDQR module dependency to your app.js.
+
+    angular.module('app', ['ng-linkIDQR']);
+
 ### Required Arguments
 
 **The directive requires 3 arguments**
