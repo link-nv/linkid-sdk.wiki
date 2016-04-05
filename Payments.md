@@ -6,8 +6,6 @@ The flow is the same as a linkID authentication session with the exception that 
 
 When polling linkID, you'll have to monitor the value of the **LinkIDPaymentState** property in the **LinkIDAuthPollResponse** for the state of the payment.
 
-If a linkID user chooses to continue the payment in his browser ( see Configuration ), the **paymentMenuURL** will be filled in and you'll have to redirect the user to there.
-
 ## Configuration
 
 #### LinkIDPaymentAmount
@@ -26,10 +24,6 @@ You can override the default payment profile with this property.
 #### paymentValidationTime
 
 Time linkID will wait for receiving an ok from a PSP asynchronously for the state of the payment. Defaults to 5 seconds. After that the LinkIDPaymentState will be WAITING_FOR_UPDATE.
-
-#### paymentAddBrowser
-
-Whether or not to allow to display the option in the client to add a payment method in the browser. Default is NOT_ALLOWED
 
 #### LinkIDPaymentMandate
 
