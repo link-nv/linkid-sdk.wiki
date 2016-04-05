@@ -55,10 +55,6 @@ Don't forget to add the linkIDQR module dependency to your app.js.
 
 ### optional parameters
 
-* `displayDownloadButtons` | `boolean` | _displays download buttons for the linkID app_
-* `initData` | `object` | _The object's fields and values will be appended to the `initHref` URL as a series of additional query parameters. This way you can give more context to your server when starting an authentication session._
-* `onQR` | `function` | _This function will be executed when the linkID QR-code is retrieved_
-
 **linkID authenticationStates:**
 * `onFailed` | `function` | _This function will be executed when the authentication/payment failed_
 * `onExpired` | `function` | _This function will be executed when the authentication/payment expires(default 15min)_
@@ -66,9 +62,12 @@ Don't forget to add the linkIDQR module dependency to your app.js.
 * `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
 * `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
 
-All the functions have a parameter called state eg. `on-success="loginSucceeded(state)"`, in which the returned authentication/payment object is passed through. This could be useful for custom error messages if the authentication/payment failed. Using this object to pass other authentication/payment information is not recommended.
+All of these functions have an optional parameter called state eg. `on-success="loginSucceeded(state)"`, in which the returned authentication/payment object is passed through. This could be useful for custom error messages if the authentication/payment failed. Using this object to pass other authentication/payment information is not recommended.
 
 **other optional attributes include:**
+* `displayDownloadButtons` | `boolean` | _displays download buttons for the linkID app_
+* `initData` | `object` | _The object's fields and values will be appended to the `initHref` URL as a series of additional query parameters. This way you can give more context to your server when starting an authentication session._
+* `onQR` | `function` | _This function will be executed when the linkID QR-code is retrieved_
 * `loadText` | `String` | _When the session is retrieved, this text will appear_
 * `autoLoad` | `boolean` | _Start the linkID authentication/payment on pageLoad_
 * `startQr` | `boolean` | _Use QR-code as authentication, even on mobile_
