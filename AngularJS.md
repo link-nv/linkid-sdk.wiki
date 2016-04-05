@@ -66,6 +66,8 @@ Don't forget to add the linkIDQR module dependency to your app.js.
 * `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
 * `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
 
+All the functions have a parameter called state, in which the returned authentication/payment object is passed through. This could be useful for custom error messages if the authentication/payment failed. Using this object to pass other authentication/payment information is not recommended.
+
 **other optional attributes include:**
 * `loadText` | `String` | _When the session is retrieved, this text will appear_
 * `autoLoad` | `boolean` | _Start the linkID authentication/payment on pageLoad_
