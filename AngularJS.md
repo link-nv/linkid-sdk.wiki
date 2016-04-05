@@ -62,7 +62,8 @@ Don't forget to add the linkIDQR module dependency to your app.js.
 * `onPayment` | `function` | _This function will be executed when the linkID payment is payed_
 * `onPaymentFailed` | `function` | _This function will be executed when the linkID payment has failed_
 
-All of these functions have an optional parameter called state eg. `on-success="loginSucceeded(state)"`, in which the returned authentication/payment object is passed through. This could be useful for custom error messages if the authentication/payment failed. Using this object to pass other authentication/payment information is not recommended.
+All of these functions have an optional parameter called state  
+eg. `on-success="loginSucceeded(state)"`, in which the returned authentication/payment object is passed through. This could be useful for custom error messages if the authentication/payment failed. Using this object to pass other authentication/payment information is not recommended.
 
 **other optional attributes include:**
 * `displayDownloadButtons` | `boolean` | _displays download buttons for the linkID app_
