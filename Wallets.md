@@ -36,7 +36,7 @@ The wallet logo to be shown to the linkID user
 
 #### expiration
 
-Expressed in seconds this will auto release wallet transaction credit for partial payments that has not been released yet. If set to 0, it will never be auto released.
+Expressed in seconds this will auto release wallet transaction credit for partial payments that has not been released yet. This value needs to be > 0
 
 #### sticky
 
