@@ -31,10 +31,6 @@ Whether a payment mandate should be created when this linkID payment session fin
 
 If the mandate is created, the application can make further payments without user interaction via the linkID **mandatePayment** API call.
 
-#### LinkIDPaymentMenu
-
-Optional list of 4 URLs to be specified in case the user adds a creditcard to his linkID account during this payment. In that case, the user will be redirected to the PSP payment menu page which when finished will redirect him to one of these 4 pages, depending on the result (success, canceled, pending, error)
-
 #### allowPartial
 
 Allow partial payments, this flag does not make sense if you allow normal payment methods.
