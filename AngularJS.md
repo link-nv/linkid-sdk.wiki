@@ -25,13 +25,13 @@ This angularJS directive requires 4 resources to work:
 
 ```html
 	<head>
-		<link rel="stylesheet" href="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/linkid-qr-1.0.0.css">
+		<link rel="stylesheet" href="//linkid.be/modules/angular/1-x/linkid-qr-1.0.0.css">
 	<head>
 	<body>
 		...
 		<script src="angular.js"></script>
 		<script src="angular-resource.js"></script>
-		<script src="//service.linkid.be/linkid-static/js/linkIDQR/angular-1.2.9/ng-linkid-qr-1.0.0.js"></script>
+		<script src="//linkid.be/modules/angular/1-x/ng-linkid-qr-1.0.0.js"></script>
 ```
 
 Don't forget to add the linkIDQR module dependency to your app.js.
